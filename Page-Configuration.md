@@ -76,7 +76,7 @@ By default, a single `html` fragment named `body`
     "key": "body",
     "name": "strings.body"
   }
-}
+]
 ```
 ##`Children` Specification
 |Value|Type|Default Value|Description|

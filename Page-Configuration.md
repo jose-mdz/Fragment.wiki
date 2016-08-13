@@ -61,7 +61,9 @@ The following configuration is for the articles section of a website that writes
 }
 ```
 ##`fragments` Specification
-Fragments are covered in detail in [Built In Fragments](https://github.com/menendezpoo/Fragment/wiki/Built-In-Fragments)
+**Fragments should be expressed as an array**. When expressed as an object, because in JavaScript objects are unsorted dictionaries, you may have unpredictable order of fragments in the page editor.
+
+Specific Fragments are covered in detail in [Built In Fragments](https://github.com/menendezpoo/Fragment/wiki/Built-In-Fragments)
 
 ###Default Fragments
 By default, when no `fragments` property is specified, a single `html` fragment named `body` is used for the page.

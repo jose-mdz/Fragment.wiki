@@ -36,22 +36,25 @@ The following configuration is for the articles section of a website that writes
          "type": "boolean"
        }
     },
-    "fragments": {
-      "intro": {
+    "fragments": [
+      {
+        "key": "intro",
         "name": "Introduction",
         "type": "html"
       },
-      "illustration": {
+      {
+        "key": "illustration",
         "name": "Illustration",
         "type": "image",
         "width": 1000,
         "height": 400      
       },
-      "body": {
+      {
+        "key": "body",
         "name": "Article",
         "type": "html"
       }
-    }
+    ]
   }
 }
 ```

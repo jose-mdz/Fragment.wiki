@@ -69,7 +69,8 @@ The following configuration is for the articles section of a website that writes
 |thumb-height|`number`|`0`|When type is `image`, image height|
 
 ###Default Fragments
-By default, a single `html` fragment named `body`
+By default, when no `fragments` property is specified, a single `html` fragment named `body` is used for the page.
+
 ```json
 [
   {

@@ -40,3 +40,6 @@ Associative Array of `Fragment` objects with fragments of the page. The array is
 
 ###`settings`
 Associative Array of `Setting` objects with settings of the page. The array is indexed by the `name` property of the `Setting`
+
+##`config`
+Associative Array containing the configuration of the page.

@@ -15,3 +15,16 @@ The theme presents `page` objects by using *Templates* which are PHP files with 
   </body>
 </html>
 ```
+
+#Available API on templates
+
+##Global variables
+
+###`page`
+`Page` being rendered.
+
+###`fragments`
+Associative Array of `Fragment` objects with fragments of the page. The array is indexed by the `name` property of the `Fragment`.
+
+###`settings`
+Associative Array of `Setting` objects with settings of the page. The array is indexed by the `name` property of the `Setting`

@@ -11,7 +11,7 @@ The theme presents `page` objects by using *Templates* which are PHP files with 
 <html lang="<?php lang(); ?>">
   <?php head(); ?>
   <body>
-    <?php body(); ?>
+    <?php page(); ?>
   </body>
 </html>
 ```

@@ -1,24 +1,23 @@
-Themes are composed by all the files that give the site visual presentation. This files are usually PHP, CSS and JavaScript files. 
-
-Themes are located in the following path of your installation:
+Themes are composed by all the files that give the site visual presentation. This files are usually PHP, CSS and JavaScript files. Themes are located in the following path of your installation:
 
 `html/themes/name-of-your-theme`
 
 The theme presents `page` objects by using *Templates* which are PHP files with instructions about rendering of pages. A pretty simple template would look like this:
 
-```html+php
+```html
 <!DOCTYPE html>
 <html>
-  <?php head(); ?>
+  <head>
+    <?php head(); ?>
+  </head>
   <body>
     <?php page(); ?>
   </body>
 </html>
 ```
 
-**Avoid Declaring `header` Tags**
-
-We encourage Fragment developers to use the `head()` function to avoid misuse or error prone tags.
+**⚠️ Collision on `<head>` tags**
+<br>We encourage Fragment developers to review the `head()` specification to avoid tag collision or misuse.
 
 #Available API on templates
 
@@ -27,12 +26,11 @@ For convenience, there key data is available through the `$GLOBALS` array of PHP
 
 ###`page`
 `Page` being rendered.
-```php
+```html
 <!DOCTYPE html>
 <html>
-  <?php head(); ?>
   <body>
-    <h1>$page->title</h1>
+    <h1><?=$page->title?></h1>
   </body>
 </html>
 ```

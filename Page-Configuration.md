@@ -58,7 +58,8 @@ The following configuration is for the articles section of a website that writes
 ##`Fragment` Specification
 |Value|Type|Default Value|Description|
 |---|---|---|---|
-|name|`string`|(empty)|Name of fragment. May be a `strings` value|
+|key|`string`|Required|Name of fragment, *variable-style*|
+|name|`string`|Required|Name of fragment. May be a `strings` value|
 |type|`string`|`html`|Type of fragment: `html`, `image`, `gallery`, `video`, `youtube`|
 |fit|`string`|`aspect-fill`|When type is `image`: `aspect-fit`, `aspect-fill` or `center`|
 |width|`number`|`0`|When type is `image`, image width|
@@ -68,9 +69,13 @@ The following configuration is for the articles section of a website that writes
 |thumb-height|`number`|`0`|When type is `image`, image height|
 
 ###Default Fragments
+By default, a single `html` fragment named `body`
 ```json
-"body": {
-  "name": "strings.body"
+[
+  {
+    "key": "body",
+    "name": "strings.body"
+  }
 }
 ```
 ##`Children` Specification

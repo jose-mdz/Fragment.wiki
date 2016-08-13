@@ -3,14 +3,15 @@ The following attributes apply for any kind of fragment:
 
 |Value|Type|Default Value|Description|
 |---|---|---|---|
-|tag|`string`|`div`|Tag to use to render tag.|
+|tag|`string`|`div`|Tag to use to render tag|
+|custom|`object`|`{}`|Safe zone to include your own settings|
 
-##HTML
+##HTML Fragment
 Admits any HTML content
 
 **Type**: `html`
 
-##Image Gallery
+##Image Gallery Fragment
 A list of images, with additional data of its presentable image. 
 
 When you add an image to the gallery, the original image is presented, though, a **thumbnail** and a **presentable** versions of the image are created.

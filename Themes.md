@@ -8,7 +8,7 @@ The theme presents `page` objects by using *Templates* which are PHP files with 
 
 ```html+php
 <!DOCTYPE html>
-<html lang="<?php lang(); ?>">
+<html>
   <?php head(); ?>
   <body>
     <?php page(); ?>

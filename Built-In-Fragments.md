@@ -1,3 +1,10 @@
+##Default Attributes
+The following attributes apply for any kind of fragment:
+
+|Value|Type|Default Value|Description|
+|---|---|---|---|
+|tag|`string`|`div`|Tag to use to render tag.|
+
 ##HTML
 Admits any HTML content
 

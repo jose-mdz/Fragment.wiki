@@ -3,6 +3,7 @@ The following attributes apply for any kind of fragment:
 
 |Value|Type|Default Value|Description|
 |---|---|---|---|
+|type|`string`|`html`|Type of fragment. Used only in the editor|
 |tag|`string`|`div`|Tag to use to render tag|
 |custom|`object`|`{}`|Safe zone to include your own settings|
 

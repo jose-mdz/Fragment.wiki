@@ -13,16 +13,18 @@ The configuration of pages is given in JSON format.
 The following configuration is for the articles section of a website that writes reviews about technology gadgets. 
 ```json
 {
-  "fragments": {
-    "intro": {
+  "fragments": [
+    {
+      "key": "intro",
       "name": "Introduction",
       "type": "html"
     },
-    "previews": {
+    {
+      "key": "previews",
       "name": "Previews",
       "type": "listing"
     }
-  },
+  ],
   "children":{
     "mayHaveChildren": false,
     "settings": {

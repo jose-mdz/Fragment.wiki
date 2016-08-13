@@ -55,18 +55,8 @@ The following configuration is for the articles section of a website that writes
   }
 }
 ```
-##`Fragment` Specification
-|Value|Type|Default Value|Description|
-|---|---|---|---|
-|key|`string`|Required|Name of fragment, *variable-style*|
-|name|`string`|Required|Name of fragment. May be a `strings` value|
-|type|`string`|`html`|Type of fragment: `html`, `image`, `gallery`, `video`, `youtube`|
-|fit|`string`|`aspect-fill`|When type is `image`: `aspect-fit`, `aspect-fill` or `center`|
-|width|`number`|`0`|When type is `image`, image width|
-|height|`number`|`0`|When type is `image`, image height|
-|thumb-fit|`string`|`aspect-fill`|When type is `gallery`: `aspect-fit`, `aspect-fill` or `center`|
-|thumb-width|`number`|`0`|When type is `image`, image width|
-|thumb-height|`number`|`0`|When type is `image`, image height|
+##`fragments` Specification
+Fragments are covered in detail in [Built In Fragments](https://github.com/menendezpoo/Fragment/wiki/Built-In-Fragments)
 
 ###Default Fragments
 By default, when no `fragments` property is specified, a single `html` fragment named `body` is used for the page.
@@ -79,7 +69,7 @@ By default, when no `fragments` property is specified, a single `html` fragment 
   }
 ]
 ```
-##`Children` Specification
+##`children`
 |Value|Type|Default Value|Description|
 |---|---|---|---|
 |mayHaveChildren|`boolean`|`true`|Value to specify if children of page may have more children|
@@ -104,7 +94,9 @@ Example of `permissions` property:
 }
 ```
 
-##`Settings` Specification
+##`settings`
+Settings are values asked to the author of the page. This is useful for customizing the pages with values that are specific to the application of the page. In the example above, the settings (of the technology blog) were used to ask the user basic aspects like the kind of the gadget the article speaks of.
+
 |Value|Type|Default Value|Description|
 |---|---|---|---|
 |name|`string`|(empty)|Name of setting. May be a `strings` value.|

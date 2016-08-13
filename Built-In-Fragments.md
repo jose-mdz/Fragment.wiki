@@ -3,8 +3,8 @@ The following attributes apply for any kind of fragment:
 
 |Value|Type|Default Value|Description|
 |---|---|---|---|
-|name|`string`|**Required**|Key for the fragment. Use *variable-style* name|
-|key|`string`|**Required**|Name for the fragment for human use|
+|key|`string`|**Required**|Key for the fragment. Use *variable-style* name|
+|name|`string`|**Required**|Name for the fragment for human use|
 |type|`string`|`html`|Type of fragment. Used only in the editor|
 |tag|`string`|`div`|Tag to use to render tag|
 |custom|`object`|`{}`|Safe zone to include your own settings|

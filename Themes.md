@@ -41,5 +41,25 @@ Associative Array of `Fragment` objects with fragments of the page. The array is
 ###`settings`
 Associative Array of `Setting` objects with settings of the page. The array is indexed by the `name` property of the `Setting`
 
-##`config`
+###`config`
 Associative Array containing the configuration of the page.
+
+##Functions
+
+###`fragment($key)`
+Prints the fragment of the specified key (if present on `$fragments` array). 
+- Fragments are printed as a `<div>`, unless the tag specified in the page configuration says otherwise.
+- The class `fragment` along with the fragment's `key` is attached as a class of the element.
+
+e.g.
+```html
+<div class="fragment body">
+ <!-- Contents of the fragment go here -->
+</div>
+```
+
+###`head()`
+Prints the following tags:
+- `<title>` for title of page
+- `<meta http-equiv="Content-Type">` for UTF-8 encoding
+- `<script>` for Google Analytics Account

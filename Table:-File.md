@@ -1,0 +1,1 @@
+This table stores data about files

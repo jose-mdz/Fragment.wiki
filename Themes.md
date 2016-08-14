@@ -53,6 +53,7 @@ Prints the fragment of the specified key (if present on `$fragments` array).
 
 e.g.
 ```html
+<!-- Rendered fragment of key: "body" -->
 <div class="fragment body">
  <!-- Contents of the fragment go here -->
 </div>
@@ -63,3 +64,8 @@ Prints the following tags:
 - `<title>` for title of page
 - `<meta http-equiv="Content-Type">` for UTF-8 encoding
 - `<script>` for Google Analytics Account
+
+###`page()`
+Prints the following tags:
+- `<h1>` with title of page
+- `<tag>` for each fragment of page

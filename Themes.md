@@ -68,4 +68,4 @@ Prints the following tags:
 ###`page()`
 Prints the following tags:
 - `<h1>` with title of page
-- `<tag>` for each fragment of page
+- `<tag>` for each fragment of page (calls `fragment($key)` function)

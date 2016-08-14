@@ -80,6 +80,7 @@ By default, when no `fragments` property is specified, a single `html` fragment 
 |Value|Type|Default Value|Description|
 |---|---|---|---|
 |mayHaveChildren|`boolean`|`true`|Value to specify if children of page may have more children|
+|template|`string`|(Inherits)|Name of the template to use|
 |fragments|`Fragments`|`true`|Default fragments for children|
 |permissions|`Permissions`|`inherit`|Default permissions for the children
 

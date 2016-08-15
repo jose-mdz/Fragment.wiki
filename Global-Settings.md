@@ -8,4 +8,9 @@ This settings are stored in the `Setting` table under the ownership:
 |title|`string`|(Empty String)| Title pattern|
 
 
+###`title`
+Used for page titles, in `sprintf` format, e.g.
+
+- `"%s - The best source of information"`
+- `"%s:  Gadgets, Phones and More"`
 

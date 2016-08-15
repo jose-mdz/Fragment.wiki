@@ -6,6 +6,7 @@ This settings are stored in the `Setting` table under the ownership:
 |Value|Type|Default Value|Description|
 |---|---|---|---|
 |title|`string`|(Empty String)| Title pattern|
+|analytics-account|`string`|(Empty String)| Google Analytics Account (UA-XXX)|
 
 
 ###`title`

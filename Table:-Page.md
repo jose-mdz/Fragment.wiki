@@ -43,7 +43,7 @@ fragments   |string[]           | Returns the specified fragments of the pages
 filters     |filter[]           | Filters the result using the specified `filter`
 page        |number             | Page Index (Of paginated result) to retrieve
 pageSize    |number             | Page Size (Of paginated result), limited by `Page::SEARCH_MAX_PAGESIZE`
-sortBy      ||
+sortBy      |string             | Sorts by the specified field. If no a field of `page` table, setting will be used.
 
 **Filter**
 <br>Filters may be passed as options to the `search` method. Filters are translated as `WHERE` clauses on a query.
@@ -51,7 +51,7 @@ sortBy      ||
 Option      | Type              | Description
 ------------|-------------------|--------------------------------------------------------------
 0           |string (optional)  | Name of A operand (May be name of setting)
-1           |string             | Operator: `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`, `&`, `|`
+1           |string             | `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`, `&`, `|`
 2           |string             | Name of B operand
 3           |string (optional)  | Name of C operand (Applies for: `BETWEEN`, `&`, `|`)
 

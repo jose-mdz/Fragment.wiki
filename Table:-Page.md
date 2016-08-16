@@ -52,7 +52,7 @@ operator    |string             | Operator
 b           |string             | Name of B operand
 c           |string (optional)  | Name of C operand (If applies)
 
-Example 1. Filter by a page value
+**Example 1**. Filter by a page value
 ```php
 <?php
   
@@ -69,7 +69,7 @@ Example 1. Filter by a page value
   ));
 ```
 
-Example 2. Filter by a setting value
+**Example 2**. Filter by a setting value
 ```php
 <?php
   

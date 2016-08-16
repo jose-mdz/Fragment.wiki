@@ -15,6 +15,7 @@ key         |varchar(200)       | URL key of page
 trash       |int                | Flag to indicate if page is in trash
 online      |int                | Flag to indicate if page is online
 template    |varchar(20)        | Name of template for page
+
 created     |datetime           | Date of creation
 modified    |datetime           | Date of modification
 title       |varchar(128)       | Title of page
@@ -40,6 +41,8 @@ idparent    |number or number[] | Returns the children of the specified page (or
 settings    |string[]           | Returns the specified settings of the pages
 fragments   |string[]           | Returns the specified fragments of the pages
 filters     |filter[]           | Filters the result using the specified `filter`
+page        |number             | Page Index (Of paginated result) to retrieve
+pageSize    |number             | Page Size (Of paginated result), limited by `Page::SEARCH_MAX_PAGESIZE`
 
 **Filter**
 <br>Filters may be passed as options to the `search` method. Filters are translated as `WHERE` clauses on a query.

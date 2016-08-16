@@ -5,7 +5,7 @@ Users may acquire two privileges:
  - **Root**. The user who can do everything on the system.
  - **SysAdmin**. If combined with **root**, enables system configuration.
 
-#Permissions on pages
+#Permissions on Pages
 Page permissions are very similar to the Unix style file permissions. Every page on the system have four type of permissions:
 
 - **Owner**. Apply to the owner of the file. 

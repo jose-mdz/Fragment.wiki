@@ -27,5 +27,44 @@ pother      |int                | Permissions of other
 
 #Page Class
 
-##`search($options)`
+##`search($page, $options)`
+Searches for pages of public access.
+
 This is one of the most powerful tools around in Fragment. Use this method to retrieve pages with different criteria. This method will use the best tools around and use as less resources as possible to bring good results.
+
+**Options**
+
+Option      | Type              | Description
+------------|-------------------|------------------------------------------------------
+idparent    |number or number[] | Returns the children of the specified page (or pages)
+settings    |string[]           | Returns the specified settings of the pages
+fragments   |string[]           | Returns the specified fragments of the pages
+filters     |filter[]           | Filters the result using the specified `filter`
+
+**Filter**
+<br>Filters may be passed as options to the `search` method.
+
+Option      | Type              | Description
+------------|-------------------|------------------------------------------------------
+setting     |string (optional)  | Name of setting. If omitted, operands are taken from `Page`
+a           |string (optional)  | Name of A operand
+operator    |string             | Operator
+b           |string             | Name of B operand
+c           |string (optional)  | Name of C operand (If applies)
+
+e.g.
+
+```php
+<?php
+  
+  // Search pages where the smartphone setting is iPhone
+  $result = Page::search(array(
+    'filters' => array(
+      array(
+        'setting' => 'smartphone',
+        'operator' => '=',
+        'b' => 'iPhone'
+      )
+    )
+  ));
+```

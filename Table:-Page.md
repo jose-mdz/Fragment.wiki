@@ -46,7 +46,7 @@ pageSize    |number             | Page Size (Of paginated result), limited by `P
 sortBy      |string             | Sorts by the specified field. If no a field of `page` table, setting will be used.
 
 **Filter**
-<br>Filters may be passed as options to the `search` method. Filters are translated as `WHERE` clauses on a query.
+<br>Filters may be passed as options to the `search` method. Filters are translated as `WHERE` clauses on a query. They are passed as non-associative arrays for code readability.
 
 Option      | Type              | Description
 ------------|-------------------|--------------------------------------------------------------

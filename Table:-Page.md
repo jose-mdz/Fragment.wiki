@@ -28,7 +28,7 @@ pother      |int                | Permissions of other
 
 #Page Class
 
-##`search($page, $options)`
+##`search($page)`
 Searches for pages of public access.
 
 This is one of the most powerful tools around in Fragment. Use this method to retrieve pages with different criteria. This method will use the best tools around and use as less resources as possible to bring good results.

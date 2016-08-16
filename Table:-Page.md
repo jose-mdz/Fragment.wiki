@@ -52,8 +52,24 @@ operator    |string             | Operator
 b           |string             | Name of B operand
 c           |string (optional)  | Name of C operand (If applies)
 
-e.g.
+Example 1. Filter by a page value
+```php
+<?php
+  
+  // Search pages modified between January 1 and 30 of 2016
+  $result = Page::search(array(
+    'filters' => array(
+      array(
+        'a' => 'modified',
+        'operator' => 'BETWEEN',
+        'b' => '2016-01-01',
+        'c' => '2016-01-30'
+      )
+    )
+  ));
+```
 
+Example 2. Filter by a setting value
 ```php
 <?php
   

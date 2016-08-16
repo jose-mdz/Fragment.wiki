@@ -42,13 +42,13 @@ fragments   |string[]           | Returns the specified fragments of the pages
 filters     |filter[]           | Filters the result using the specified `filter`
 
 **Filter**
-<br>Filters may be passed as options to the `search` method.
+<br>Filters may be passed as options to the `search` method. Filters are translated as `WHERE` clauses on a query.
 
 Option      | Type              | Description
-------------|-------------------|------------------------------------------------------
+------------|-------------------|--------------------------------------------------------------
 setting     |string (optional)  | Name of setting. If omitted, operands are taken from `Page`
 a           |string (optional)  | Name of A operand
-operator    |string             | Operator
+operator    |string             | Operator: `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`
 b           |string             | Name of B operand
 c           |string (optional)  | Name of C operand (If applies)
 

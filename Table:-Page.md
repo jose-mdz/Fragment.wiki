@@ -43,46 +43,51 @@ fragments   |string[]           | Returns the specified fragments of the pages
 filters     |filter[]           | Filters the result using the specified `filter`
 page        |number             | Page Index (Of paginated result) to retrieve
 pageSize    |number             | Page Size (Of paginated result), limited by `Page::SEARCH_MAX_PAGESIZE`
+sortBy      ||
 
 **Filter**
 <br>Filters may be passed as options to the `search` method. Filters are translated as `WHERE` clauses on a query.
 
 Option      | Type              | Description
 ------------|-------------------|--------------------------------------------------------------
-setting     |string (optional)  | Name of setting. If omitted, operands are taken from `Page`
-a           |string (optional)  | Name of A operand
-operator    |string             | Operator: `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`
-b           |string             | Name of B operand
-c           |string (optional)  | Name of C operand (Applies for: `BETWEEN`)
+0           |string (optional)  | Name of A operand (May be name of setting)
+1           |string             | Operator: `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`, `&`, `|`
+2           |string             | Name of B operand
+3           |string (optional)  | Name of C operand (Applies for: `BETWEEN`, `&`, `|`)
 
 **Example 1**. Filter by a page value
+```php
+<?php
+  
+  // Search pages modified after January 1, 2016
+  $result = Page::search(array(
+    'filters' => array(
+       array('modified', '>', '2016-01-01')
+    )
+  ));
+```
+
+**Example 2**. Filter using B and C operands
 ```php
 <?php
   
   // Search pages modified between January 1 and 30 of 2016
   $result = Page::search(array(
     'filters' => array(
-      array(
-        'a' => 'modified',
-        'operator' => 'BETWEEN',
-        'b' => '2016-01-01',
-        'c' => '2016-01-30'
-      )
+       array('modified', 'BETWEEN', '2016-01-01', 'c' => '2016-01-30')
     )
   ));
 ```
 
-**Example 2**. Filter by a setting value
+**Example 3**. Filter by a setting value
 ```php
 <?php
   
   // Search pages where the smartphone setting is iPhone
   $result = Page::search(array(
     'filters' => array(
-      array(
-        'setting' => 'smartphone',
-        'operator' => '=',
-        'b' => 'iPhone'
+      // Page table has no smartphone column, so it will be assumed that 'smartphone' is a setting
+      array('smartphone', '=', 'iPhone')
       )
     )
   ));

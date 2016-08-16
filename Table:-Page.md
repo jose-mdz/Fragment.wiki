@@ -50,7 +50,7 @@ setting     |string (optional)  | Name of setting. If omitted, operands are take
 a           |string (optional)  | Name of A operand
 operator    |string             | Operator: `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`
 b           |string             | Name of B operand
-c           |string (optional)  | Name of C operand (If applies)
+c           |string (optional)  | Name of C operand (Applies for: `BETWEEN`)
 
 **Example 1**. Filter by a page value
 ```php

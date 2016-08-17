@@ -56,6 +56,7 @@ pageSize    |number             | Page Size (Of paginated result), limited by `P
 sortBy      |string             | Sorts by the specified field. If no a field of `page` table, setting will be used.
 
 **About Fragments**
+
 The `fragments` option is useful to specify what fragments should the page should have loaded by the time the result arrives.
 
 - The `fragments` option must be an array.

@@ -197,7 +197,7 @@ Index       | Content           | Default  | Description
 
 SortBy may be passed as a string or an array.
 
-- If **passed as a string**, string will be taken as the only sort criteria with no cast 
+- If passed as a string, string will be taken as the only sort criteria with no cast 
 - The default sort criteria is `created DESC`
 
 **SortBy Example 1**. Sort the result by modification date.

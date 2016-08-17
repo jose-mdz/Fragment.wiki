@@ -55,7 +55,15 @@ page        |number             | Page Index (Of paginated result) to retrieve
 pageSize    |number             | Page Size (Of paginated result), limited by `Page::SEARCH_MAX_PAGESIZE`
 sortBy      |string             | Sorts by the specified field. If no a field of `page` table, setting will be used.
 
-**Options Example 1**. Retrieve children of current page with `photos` fragment
+**About Fragments**
+The `fragments` option is useful to specify what fragments should the page should have loaded by the time the result arrives.
+
+- The `fragments` option must be an array.
+- The contents of the array must be the name of the fragments to load.
+- Beware that fragments usually contain **large** portions of data. 
+- Asking for many fragments on large results may impact the performance of the app greatly.
+
+**Fragments Example 1**. Retrieve children of current page with `photos` fragment
 ```php
 <?php
 

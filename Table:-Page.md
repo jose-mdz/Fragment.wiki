@@ -195,13 +195,15 @@ Specified in the format `field ASC Cast`, splitted by white spaces:
 Index       | Content           | Default  | Description
 ------------|-------------------|----------|--------------------------------------------------------------
 0           |Field to sort      |(Required)| Name of the column or setting to order
-1           |Ascending or Desc. |`ASC`     | The keyword `ASC` or `DESC`
+1           |Sort Direction     |`ASC`     | The keyword `ASC` or `DESC`
 2           |Cast Type          |`string`  | Cast type: `integer`, `float`, `date`, `datetime`
 
 SortBy may be passed as a string or an array.
 
 - If passed as a string, string will be taken as the only sort criteria.
 - If passed as an array, many sort criteria will be recognized.
+- If no direction is specified, `ASC` value will be assumed.
+- If no casting is specified, no casting will be performed.
 - The default sort criteria is `created DESC`.
 
 **SortBy Example 1**. Sort the result by modification date.

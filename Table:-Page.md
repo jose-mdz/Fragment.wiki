@@ -176,10 +176,12 @@ Each filter is concatenated to the next one using an `AND` operator. If you want
   // Search pages about smartphones or smartwatches
   $result = Page::search(array(
     'filters' => array(
-       array('group' => 
-         array('gadget', 'smartphone'),
-         array('gadget', 'smartwatch')
-       )
-    )
+       array(
+         'group' => array(
+           array('gadget', 'smartphone'),
+           array('gadget', 'smartwatch')
+         ) // End Group
+       ) // End Filter
+    ) // End Filters
   ));
 ```

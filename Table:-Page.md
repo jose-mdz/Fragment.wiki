@@ -98,7 +98,7 @@ a           |string             |(Required)| Name of `A` operand (May be name of
 operator    |string (optional)  |`=`       | `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`, `&`, `|`
 b           |string             |(Required)| Value of `B` operand
 c           |string (optional)  |          | Value of `C` operand (Applies for: `BETWEEN`, `&`, `|`)
-type        |string (optional)  |`float`   | `integer`, `float`, `date`, `datetime`
+type        |string (optional)  |`string`  | `integer`, `float`, `date`, `datetime`
 
 - The filters represent *comparison* operations where the operands are denominated `A`, `B`, and `C` when operation is ternary. 
 - The `A` operator may be the name of a column in the `page` table, or the name of a `setting` related to the `page`. 

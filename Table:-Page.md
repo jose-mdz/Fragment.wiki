@@ -187,6 +187,7 @@ Each filter is concatenated to the next one using an `AND` operator. If you want
 ```
 
 **About SortBy**
+
 SortBy is composed as strings that indicates how to sort the result of the search. Sorting the result may involve casting as well, when the sort criteria is the name of a setting. 
 
 Index       | Content           | Default  | Description
@@ -197,7 +198,7 @@ Index       | Content           | Default  | Description
 SortBy may be passed as a string or an array.
 
 - If **passed as a string**, string will be taken as the only sort criteria with no cast 
-
+- The default sort criteria is `created DESC`
 
 **SortBy Example 1**. Sort the result by modification date.
 ```php

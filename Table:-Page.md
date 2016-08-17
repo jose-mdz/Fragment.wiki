@@ -50,10 +50,10 @@ Option      | Type              | Description
 idparent    |number or number[] | Returns the children of the specified page (or pages)
 settings    |string[]           | Returns the specified settings of the pages
 fragments   |string[]           | Returns the specified fragments of the pages
-filters     |filter[]           | Filters the result using the specified `filter`
+filters     |filter[]           | Filters the result (See About Filters)
 page        |number             | Page Index (Of paginated result) to retrieve
 pageSize    |number             | Page Size (Of paginated result), limited by `Page::SEARCH_MAX_PAGESIZE`
-sortBy      |string             | Sorts by the specified field. If no a field of `page` table, setting will be used.
+sortBy      |sort[]             | Sorts the result (See About SortBy)
 
 **About Fragments**
 
@@ -185,3 +185,14 @@ Each filter is concatenated to the next one using an `AND` operator. If you want
     ) // End Filters
   ));
 ```
+
+**About SortBy**
+
+Sorting the result may involve casting as well, when the sort criteria is the name of a setting. SortBy is passed as an array.
+
+Index       | Content           | Default  | Description
+------------|-------------------|----------|--------------------------------------------------------------
+0           |Sort Criteria      |(Required)| Name of the field (optionally) followed by `ASC` or `DESC`
+1           |Cast Type          |`string`  | Cast type: `integer`, `float`, `date`, `datetime`
+
+The sort option *may be passed as an array of arrays*, to indicate multiple sort criteria.

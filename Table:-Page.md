@@ -103,7 +103,8 @@ type        |string (optional)  |`string`  | `integer`, `float`, `date`, `dateti
 - The filters represent *comparison* operations where the operands are denominated `A`, `B`, and `C` when operation is ternary. 
 - The `A` operator may be the name of a column in the `page` table, or the name of a `setting` related to the `page`. 
 - Currently, `B` and `C` operands may be only constants. They can't be names of settings or columns.
-- About the `type` field. Because the values of the settings are stored as text in the database, its important to specify the correct `type` of casting so the comparison is performed correctly. 
+- The `type` field is about casting. Because the values of the settings are stored as text in the database, its important to specify the correct `type` of casting so the comparison is performed correctly. 
+- Always use `type` casting when comparing non-strings, such as numbers and dates, times and so on.
 - If you set the `type` field to `date` or `datetime`, make sure the contents of the setting are in MySQL `date` or `datetime` formats.
 
 To improve readability, you may pass filters as both *associative arrays* or *indexed* arrays. When processing *indexed* arrays, the number of elements in the filter array will be treated as follows:

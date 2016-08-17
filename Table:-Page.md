@@ -114,13 +114,6 @@ To improve readability, you may pass filters as both *associative arrays* or *in
 - **4 elements**: Will be taken as `A`, `operator`, `B` and `C`, respectively.
 - **5 elements**: Will be taken as `A`, `operator`, `B`, `C` and `type`, respectively.
 
-**Grouping Filters**
-Each filter is concatenated to the next one using an `AND` operator. If you want to obtain `OR` operators you should use grouping of filters.
-
-- A group is a filter of only one member named `group`.
-- The `group` member must be an array containing more filters.
-- Filters inside the `group` array are concatenated using `OR` operators.
-
 **Filters Example 1**. Get pages where the value of the `gadget` setting is equals to `smartphone`
 ```php
 <?php

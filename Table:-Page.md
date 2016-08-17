@@ -55,7 +55,30 @@ page        |number             | Page Index (Of paginated result) to retrieve
 pageSize    |number             | Page Size (Of paginated result), limited by `Page::SEARCH_MAX_PAGESIZE`
 sortBy      |string             | Sorts by the specified field. If no a field of `page` table, setting will be used.
 
-**Filter**
+**Options Example 1**. Retrieve children of current page with `photos` fragment
+```php
+<?php
+
+   // Get children with fragment named 'photos'
+   $result = Page::search(array(
+     'idparent' => $page->idpage,
+     'fragments' => array('photos')
+   ));
+
+   // Scan result to print fragment contents
+   foreach($result['records'] as $page){
+
+     // Check if page has fragment, (It won't if user haven't saved it)
+     if(isset($page->fragments['photos'])){
+
+       // Prints the photos fragment
+       echo $page->fragments['photos']->value;
+     }
+   }
+
+```
+
+**About Filters**
 <br>Filters may be passed as options to the `search` method, they are useful, powerful ways for delimitating page search through conditions.
 
 Option      | Type              | Default  | Description

@@ -196,7 +196,7 @@ Index       | Content           | Default  | Description
 
 SortBy may be passed as a string or an array.
 
-- If **passed as a string*, string will be taken as the only sort criteria with no cast 
+- If **passed as a string**, string will be taken as the only sort criteria with no cast 
 
 
 **SortBy Example 1**. Sort the result by modification date.
@@ -211,8 +211,6 @@ SortBy may be passed as a string or an array.
 
 ```
 
-
-
 **SortBy Example 2**. Sort the result by the value of the setting named `likes`.
 ```php
 <?php
@@ -221,6 +219,21 @@ SortBy may be passed as a string or an array.
   $result = Page::search(array(
     // Casting to integer is necessary.
     'sortBy' => 'likes DESC integer'
+  ));
+
+```
+
+
+**SortBy Example 3**. Sort the result by `likes` and then the title of the page.
+```php
+<?php
+
+  // Sort by number of likes.
+  $result = Page::search(array(
+    'sortBy' => array(
+         'likes DESC integer',
+         'title ASC'
+     )
   ));
 
 ```

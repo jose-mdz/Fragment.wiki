@@ -190,10 +190,13 @@ Each filter is concatenated to the next one using an `AND` operator. If you want
 
 SortBy is composed as strings that indicates how to sort the result of the search. Sorting the result may involve casting as well, when the sort criteria is the name of a setting. 
 
+Specified in the format `field ASC Cast`, splitted by white spaces:
+
 Index       | Content           | Default  | Description
 ------------|-------------------|----------|--------------------------------------------------------------
-0           |Sort Criteria      |(Required)| Name of the field (optionally) followed by `ASC` or `DESC`
-1           |Cast Type          |`string`  | Cast type: `integer`, `float`, `date`, `datetime`
+0           |Field to sort      |(Required)| Name of the column or setting to order
+1           |Ascending or Desc. |`ASC`     | The keyword `ASC` or `DESC`
+2           |Cast Type          |`string`  | Cast type: `integer`, `float`, `date`, `datetime`
 
 SortBy may be passed as a string or an array.
 

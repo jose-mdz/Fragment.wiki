@@ -48,12 +48,13 @@ sortBy      |string             | Sorts by the specified field. If no a field of
 **Filter**
 <br>Filters may be passed as options to the `search` method. Filters are translated as `WHERE` clauses on a query. They are passed as non-associative arrays for code readability.
 
-Option      | Type              | Description
-------------|-------------------|--------------------------------------------------------------
-0           |string (optional)  | Name of A operand (May be name of setting)
-1           |string             | `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`, `&`, `|`
-2           |string             | Name of B operand
-3           |string (optional)  | Name of C operand (Applies for: `BETWEEN`, `&`, `|`)
+Option      | Type              | Default  | Description
+------------|-------------------|----------|--------------------------------------------------------------
+a           |string             |(Required)| Name of A operand (May be name of setting)
+operator    |string             |`=`       | `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`, `&`, `|`
+b           |string             |(Required)| Name of B operand
+c           |string (optional)  |          | Name of C operand (Applies for: `BETWEEN`, `&`, `|`)
+type        |string             |`float`   | `integer`, `float`, `date`, `datetime`
 
 **Example 1**. Filter by a page value
 ```php

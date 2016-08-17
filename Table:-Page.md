@@ -54,7 +54,7 @@ a           |string             |(Required)| Name of A operand (May be name of s
 operator    |string             |`=`       | `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`, `&`, `|`
 b           |string             |(Required)| Name of B operand
 c           |string (optional)  |          | Name of C operand (Applies for: `BETWEEN`, `&`, `|`)
-type        |string             |`float`   | `integer`, `float`, `date`, `datetime`
+type        |string (optional)  |`float`   | `integer`, `float`, `date`, `datetime`
 
 **Example 1**. Filter by a page value
 ```php

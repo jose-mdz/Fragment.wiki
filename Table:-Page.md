@@ -187,12 +187,40 @@ Each filter is concatenated to the next one using an `AND` operator. If you want
 ```
 
 **About SortBy**
-
-Sorting the result may involve casting as well, when the sort criteria is the name of a setting. SortBy is passed as an array.
+SortBy is composed as strings that indicates how to sort the result of the search. Sorting the result may involve casting as well, when the sort criteria is the name of a setting. 
 
 Index       | Content           | Default  | Description
 ------------|-------------------|----------|--------------------------------------------------------------
 0           |Sort Criteria      |(Required)| Name of the field (optionally) followed by `ASC` or `DESC`
 1           |Cast Type          |`string`  | Cast type: `integer`, `float`, `date`, `datetime`
 
-The sort option *may be passed as an array of arrays*, to indicate multiple sort criteria.
+SortBy may be passed as a string or an array.
+
+- If **passed as a string*, string will be taken as the only sort criteria with no cast 
+
+
+**SortBy Example 1**. Sort the result by modification date.
+```php
+<?php
+
+  // Search children of page 100
+  $result = Page::search(array(
+    'idparent' => 100,
+    'sortBy' => 'modified DESC'
+  ));
+
+```
+
+
+
+**SortBy Example 2**. Sort the result by the value of the setting named `likes`.
+```php
+<?php
+
+  // Sort by number of likes.
+  $result = Page::search(array(
+    // Casting to integer is necessary.
+    'sortBy' => 'likes DESC integer'
+  ));
+
+```

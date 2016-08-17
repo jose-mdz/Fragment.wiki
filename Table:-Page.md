@@ -12,10 +12,9 @@ idgroup     |int                | Id of page group
 iduser      |int                | Id of owner of the page
 guid        |varchar(50)        | GUID of page
 key         |varchar(200)       | URL key of page
-trash       |int                | Flag to indicate if page is in trash
+flags       |int                | Flags of the page
 online      |int                | Flag to indicate if page is online
 template    |varchar(20)        | Name of template for page
-
 created     |datetime           | Date of creation
 modified    |datetime           | Date of modification
 title       |varchar(128)       | Title of page
@@ -25,10 +24,21 @@ sort        |varchar(20)        | Sorting algorithm to use for children
 powner      |int                | Permissions of owner
 group       |int                | Permissions of group
 pother      |int                | Permissions of other
+pworld      |int                | Permissions of world
+
+**Flags of the page**
+
+The `flags` field of the database is used for binary flags.
+
+Name        | Value             | Description
+------------|-------------------|----------------------------------------------------
+Is Home Page|1                  | Indicates the page is the start page or homepage.
+In Trash    |1024               | Indicates the page is currently in the trash.
+
 
 #Page Class
 
-##`search($page)`
+##`search($options)`
 Searches for pages of public access.
 
 This is one of the most powerful tools around in Fragment. Use this method to retrieve pages with different criteria. This method will use the best tools around and use as less resources as possible to bring good results.
@@ -57,13 +67,9 @@ c           |string (optional)  |          | Value of `C` operand (Applies for: 
 type        |string (optional)  |`float`   | `integer`, `float`, `date`, `datetime`
 
 - The filters represent *comparison* operations where the operands are denominated `A`, `B`, and `C` when operation is ternary. 
-
 - The `A` operator may be the name of a column in the `page` table, or the name of a `setting` related to the `page`. 
-
 - Currently, `B` and `C` operands may be only constants. They can't be names of settings or columns.
-
 - About the `type` field. Because the values of the settings are stored as text in the database, its important to specify the correct `type` of casting so the comparison is performed correctly. 
-
 - If you set the `type` field to `date` or `datetime`, make sure the contents of the setting are in MySQL `date` or `datetime` formats.
 
 To improve readability, you may pass filters as both *associative arrays* or *indexed* arrays. When processing *indexed* arrays, the number of elements in the filter array will be treated as follows:
@@ -73,40 +79,51 @@ To improve readability, you may pass filters as both *associative arrays* or *in
 - **4 elements**: Will be taken as `A`, `operator`, `B` and `C`, respectively.
 - **5 elements**: Will be taken as `A`, `operator`, `B`, `C` and `type`, respectively.
 
-**Example 1**. Filter by a page value
+**Filters Example 1**. Get pages where the value of the `gadget` setting is equals to `smartphone`
 ```php
 <?php
-  
+  // Get pages about smartphones
+  $result = Page::search(array(
+    'filters' => array(
+       array('gadget', 'smartphone')
+    )
+  ));
+```
+
+**Filters Example 2**. Find pages modified after a certain date
+```php
+<?php
   // Search pages modified after January 1, 2016
   $result = Page::search(array(
     'filters' => array(
-       array('modified', '>', '2016-01-01')
+       array(
+        'a' => 'modified', 
+        'operator' => '>', 
+        'b' => '2016-01-01', 
+        'type' => 'date')
     )
   ));
 ```
 
-**Example 2**. Filter using B and C operands
+**Filters Example 3**. Filter using B and C operands
 ```php
 <?php
-  
   // Search pages modified between January 1 and 30 of 2016
   $result = Page::search(array(
     'filters' => array(
-       array('modified', 'BETWEEN', '2016-01-01', 'c' => '2016-01-30')
+       array('modified', 'BETWEEN', '2016-01-01', '2016-01-30', 'date')
     )
   ));
 ```
 
-**Example 3**. Filter by a setting value
+**Filters Example 4**. Same as example 2, but in indexed array format
 ```php
 <?php
-  
-  // Search pages where the smartphone setting is iPhone
+  // Search pages modified after January 1, 2016
   $result = Page::search(array(
     'filters' => array(
-      // Page table has no smartphone column, so it will be assumed that 'smartphone' is a setting
-      array('smartphone', '=', 'iPhone')
-      )
+       // We pass null as the C operator because it's not needed
+       array('modified', '>', '2016-01-01', null, 'date') 
     )
   ));
 ```

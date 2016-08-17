@@ -63,6 +63,8 @@ The `fragments` option is useful to specify what fragments should the page shoul
 - The contents of the array must be the name of the fragments to load.
 - Beware that fragments usually contain **large** portions of data. 
 - Asking for many fragments on large results may impact the performance of the app greatly.
+- The fragments are loaded in an *associative array* property called `fragments`.
+- The `fragments` property may be an empty array, but never `null`.
 
 **Fragments Example 1**. Retrieve children of current page with `photos` fragment
 ```php

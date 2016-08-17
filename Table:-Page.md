@@ -51,7 +51,7 @@ sortBy      |string             | Sorts by the specified field. If no a field of
 Option      | Type              | Default  | Description
 ------------|-------------------|----------|--------------------------------------------------------------
 a           |string             |(Required)| Name of A operand (May be name of setting)
-operator    |string             |`=`       | `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`, `&`, `|`
+operator    |string (optional)  |`=`       | `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`, `&`, `|`
 b           |string             |(Required)| Name of B operand
 c           |string (optional)  |          | Name of C operand (Applies for: `BETWEEN`, `&`, `|`)
 type        |string (optional)  |`float`   | `integer`, `float`, `date`, `datetime`

@@ -46,15 +46,32 @@ pageSize    |number             | Page Size (Of paginated result), limited by `P
 sortBy      |string             | Sorts by the specified field. If no a field of `page` table, setting will be used.
 
 **Filter**
-<br>Filters may be passed as options to the `search` method. Filters are translated as `WHERE` clauses on a query. They are passed as non-associative arrays for code readability.
+<br>Filters may be passed as options to the `search` method, they are useful, powerful ways for delimitating page search through conditions.
 
 Option      | Type              | Default  | Description
 ------------|-------------------|----------|--------------------------------------------------------------
-a           |string             |(Required)| Name of A operand (May be name of setting)
+a           |string             |(Required)| Name of `A` operand (May be name of setting)
 operator    |string (optional)  |`=`       | `=`, `!=`, `<`, `>`, `<=`, `>=`, `BETWEEN`, `LIKE`, `&`, `|`
-b           |string             |(Required)| Name of B operand
-c           |string (optional)  |          | Name of C operand (Applies for: `BETWEEN`, `&`, `|`)
+b           |string             |(Required)| Value of `B` operand
+c           |string (optional)  |          | Value of `C` operand (Applies for: `BETWEEN`, `&`, `|`)
 type        |string (optional)  |`float`   | `integer`, `float`, `date`, `datetime`
+
+- The filters represent *comparison* operations where the operands are denominated `A`, `B`, and `C` when operation is ternary. 
+
+- The `A` operator may be the name of a column in the `page` table, or the name of a `setting` related to the `page`. 
+
+- Currently, `B` and `C` operands may be only constants. They can't be names of settings or columns.
+
+- About the `type` field. Because the values of the settings are stored as text in the database, its important to specify the correct `type` of casting so the comparison is performed correctly. 
+
+- If you set the `type` field to `date` or `datetime`, make sure the contents of the setting are in MySQL `date` or `datetime` formats.
+
+To improve readability, you may pass filters as both *associative arrays* or *indexed* arrays. When processing *indexed* arrays, the number of elements in the filter array will be treated as follows:
+
+- **2 elements**: Will be taken as operands `A` and `B` respectively. Operator will be taken as `=`
+- **3 elements**: Will be taken as `A`, `operator`, and `B`, respectively.
+- **4 elements**: Will be taken as `A`, `operator`, `B` and `C`, respectively.
+- **5 elements**: Will be taken as `A`, `operator`, `B`, `C` and `type`, respectively.
 
 **Example 1**. Filter by a page value
 ```php

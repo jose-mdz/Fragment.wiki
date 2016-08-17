@@ -204,6 +204,7 @@ SortBy may be passed as a string or an array.
 - If passed as an array, many sort criteria will be recognized.
 - If no direction is specified, `ASC` value will be assumed.
 - If no casting is specified, no casting will be performed.
+- No casting is necessary for `page` table columns.
 - The default sort criteria is `created DESC`.
 
 **SortBy Example 1**. Sort the result by modification date.

@@ -7,7 +7,7 @@
 **Configuration**
 - Users & Groups
 - [Security & Permissions](https://github.com/menendezpoo/Fragment/wiki/Security-&-Permissions)
-- Page Configuration
+- [Page Configuration](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration)
 - [Built In Fragments](https://github.com/menendezpoo/Fragment/wiki/Built-In-Fragments)
 
 **Theme Development**

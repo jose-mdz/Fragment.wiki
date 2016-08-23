@@ -17,7 +17,7 @@ The theme presents `page` objects by using *Templates* which are PHP files with 
 ```
 
 **⚠️ Collision on `<head>` tags**
-<br>We encourage Fragment developers to review the `head()` specification to avoid tag collision or misuse.
+<br>We **strongly** suggest to review the `head()` specification to avoid tag collision or misuse.
 
 #Available API on templates
 

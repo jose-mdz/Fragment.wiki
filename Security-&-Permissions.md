@@ -11,9 +11,9 @@ Users may acquire two privileges:
 #Permissions on Pages
 Every page on the system have four type of permissions:
 
-- **Owner**. Apply to the owner of the file. 
-- **Group**. Apply to users on the group of the file.
-- **Other**. Apply to every other user on the system.
-- **World**. Apply to the web in general.
+- **Owner**. Permissions for the owner of the file. 
+- **Group**. Permissions for users on the group of the file.
+- **Other**. Permissions for every other user on the system.
+- **World**. Permissions for the out world, the web in general.
 
 

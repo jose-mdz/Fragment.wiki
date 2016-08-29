@@ -1,5 +1,58 @@
 The page configuration determines its behavior and its children.
 
+
+##`fragments` Specification
+**Fragments should be expressed as an array**. When expressed as an object, because in JavaScript objects are unsorted dictionaries, you may have unpredictable order of fragments in the page editor.
+
+Specific Fragments are covered in detail in [Built In Fragments](https://github.com/menendezpoo/Fragment/wiki/Built-In-Fragments)
+
+###Default Fragments
+By default, when no `fragments` property is specified, a single `html` fragment named `body` is used for the page.
+
+```json
+[
+  {
+    "key": "body",
+    "name": "strings.body"
+  }
+]
+```
+##`children`
+|Value|Type|Default Value|Description|
+|---|---|---|---|
+|mayHaveChildren|`boolean`|`true`|Value to specify if children of page may have more children|
+|template|`string`|(Inherits)|Name of the template to use|
+|fragments|`Fragments`|`true`|Default fragments for children|
+|permissions|`Permissions`|`inherit`|Default permissions for the children
+
+###Default Children
+```json
+"children": {
+  "mayHaveChildren": true
+}
+```
+
+Example of `permissions` property:
+```json
+"children": {
+  "permissions": {
+    "owner": 59,
+    "group": 27,
+    "other": 0
+  }
+}
+```
+
+##`settings`
+Settings are values asked to the author of the page. This is useful for customizing the pages with values that are specific to the application of the page. In the example above, the settings (of the technology blog) were used to ask the user basic aspects like the kind of the gadget the article speaks of.
+
+|Value|Type|Default Value|Description|
+|---|---|---|---|
+|name|`string`|(empty)|Name of setting. May be a `strings` value.|
+|type|`string`|`string`|Type of setting: `string`, `boolean` or `enumeration`|
+|options|`array`, `object`|`undefined`|Options when type is `enumeration`|
+|required|`boolean`|`false`|Tells if the setting is required
+
 ##Configuration Specification
 The configuration of pages is given in JSON format.
 
@@ -60,54 +113,3 @@ The following configuration is for the articles section of a website that writes
   }
 }
 ```
-##`fragments` Specification
-**Fragments should be expressed as an array**. When expressed as an object, because in JavaScript objects are unsorted dictionaries, you may have unpredictable order of fragments in the page editor.
-
-Specific Fragments are covered in detail in [Built In Fragments](https://github.com/menendezpoo/Fragment/wiki/Built-In-Fragments)
-
-###Default Fragments
-By default, when no `fragments` property is specified, a single `html` fragment named `body` is used for the page.
-
-```json
-[
-  {
-    "key": "body",
-    "name": "strings.body"
-  }
-]
-```
-##`children`
-|Value|Type|Default Value|Description|
-|---|---|---|---|
-|mayHaveChildren|`boolean`|`true`|Value to specify if children of page may have more children|
-|template|`string`|(Inherits)|Name of the template to use|
-|fragments|`Fragments`|`true`|Default fragments for children|
-|permissions|`Permissions`|`inherit`|Default permissions for the children
-
-###Default Children
-```json
-"children": {
-  "mayHaveChildren": true
-}
-```
-
-Example of `permissions` property:
-```json
-"children": {
-  "permissions": {
-    "owner": 59,
-    "group": 27,
-    "other": 0
-  }
-}
-```
-
-##`settings`
-Settings are values asked to the author of the page. This is useful for customizing the pages with values that are specific to the application of the page. In the example above, the settings (of the technology blog) were used to ask the user basic aspects like the kind of the gadget the article speaks of.
-
-|Value|Type|Default Value|Description|
-|---|---|---|---|
-|name|`string`|(empty)|Name of setting. May be a `strings` value.|
-|type|`string`|`string`|Type of setting: `string`, `boolean` or `enumeration`|
-|options|`array`, `object`|`undefined`|Options when type is `enumeration`|
-|required|`boolean`|`false`|Tells if the setting is required

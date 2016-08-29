@@ -110,3 +110,4 @@ Settings are values asked to the author of the page. This is useful for customiz
 |name|`string`|(empty)|Name of setting. May be a `strings` value.|
 |type|`string`|`string`|Type of setting: `string`, `boolean` or `enumeration`|
 |options|`array`, `object`|`undefined`|Options when type is `enumeration`|
+|required|`boolean`|`false`|Tells if the setting is required

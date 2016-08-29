@@ -4,6 +4,7 @@ The page configuration determines its behavior and its children. It is specified
 - [Fragments](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#fragments)
 - [Settings](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#settings)
 - [Children](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#children)
+- [Example](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#example)
 
 ###JSON Format
 The configuration of the page is stored in JSON format. Notice that this format requires that the format complies with the [JSON standard](http://www.json.org/), which often confuses programmers who omit some required characters.
@@ -77,8 +78,9 @@ Settings are values asked to the author of the page. This is useful for customiz
 
 
 
-##Configuration Example
+#Example
 The following configuration is for the articles section of a website that writes reviews about technology gadgets. 
+
 ```json
 {
   "fragments": [

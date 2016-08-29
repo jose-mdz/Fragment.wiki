@@ -1,5 +1,7 @@
-The page configuration determines its behavior and its children.
+The page configuration determines its behavior and its children. It is specified on the *Configuration Tab* when you select the page in the page explorer.
 
+**JSON Format**
+The configuration of the page is stored in JSON format. Notice that this format requires that the format complies with the [JSON standard](http://www.json.org/), which often confuses programmers who omit some required characters.
 
 ##`fragments` Specification
 **Fragments should be expressed as an array**. When expressed as an object, because in JavaScript objects are unsorted dictionaries, you may have unpredictable order of fragments in the page editor.

@@ -15,7 +15,8 @@ Users may be flagged with the following attributes:
 - **In Trash**. User is no longer in use.
 
 ##Managing Users
-Only **root** users may manage the users catalog.
+- Only **root** users may manage the users catalog.
+- When inserting users, the *May User Backend* attribute is granted.
 
 ###Changing Passwords
 - **Root** users are able to change password of any user.

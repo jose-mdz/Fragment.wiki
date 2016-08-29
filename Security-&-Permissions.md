@@ -28,6 +28,9 @@ The following permissions may be specified for the permission levels:
 - **Insert Child**. Allows the user to insert a child page into the page.
 - **Read Children**. Allows the user to know the children of the page, besides child where user is owner.
 
+###World Level Permissions
+Only the **Read** and **Read Children** permissions may be specified for *world* level.
+
 ###When User is Owner and doesn't Have Write Permissions
 There is a special case when a user is owner of a page and doesn't have write permissions. In this case, the user may be able to make changes to the page as long as the page is **not online**. Once the page becomes online, the owner will not longer be able to modify its contents.
 

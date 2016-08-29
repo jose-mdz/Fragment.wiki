@@ -36,6 +36,19 @@ By default, when no `fragments` property is specified, a single `html` fragment 
   }
 ]
 ```
+#Settings
+Settings are values asked to the author of the page. 
+
+This is useful for customizing the pages with values that are specific to the application of the page. You may define as many settings for the page as you want. 
+
+|Value|Type|Default Value|Description|
+|---|---|---|---|
+|name|`string`|(empty)|Name of setting. May be a `strings` value.|
+|type|`string`|`string`|Type of setting: `string`, `boolean` or `enumeration`|
+|options|`array`, `object`|`undefined`|Options when type is `enumeration`|
+|required|`boolean`|`false`|Tells if the setting is required
+
+
 #Children
 Children refers to the pages that belong to the page. Websites have a tree-like structure, where the name child is applied to the nodes that follow a particular node.
 
@@ -64,18 +77,6 @@ Example of `permissions` property:
   }
 }
 ```
-
-##`settings`
-Settings are values asked to the author of the page. This is useful for customizing the pages with values that are specific to the application of the page. In the example above, the settings (of the technology blog) were used to ask the user basic aspects like the kind of the gadget the article speaks of.
-
-|Value|Type|Default Value|Description|
-|---|---|---|---|
-|name|`string`|(empty)|Name of setting. May be a `strings` value.|
-|type|`string`|`string`|Type of setting: `string`, `boolean` or `enumeration`|
-|options|`array`, `object`|`undefined`|Options when type is `enumeration`|
-|required|`boolean`|`false`|Tells if the setting is required
-
-
 
 #Example
 The following configuration is for the articles section of a website that writes reviews about technology gadgets. 

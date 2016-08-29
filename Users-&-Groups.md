@@ -17,6 +17,10 @@ Users may be flagged with the following attributes:
 ##Managing Users
 Only **root** users may manage the users catalog.
 
+##Changing Passwords
+- **Root** users are able to change password of any user.
+- Other users may only change its own password.
+
 #Groups
 Groups of users may be constructed in order to control access in a more granular way. 
 

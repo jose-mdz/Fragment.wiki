@@ -12,6 +12,7 @@ All pages have a user *owner* and a *group*. By default all pages are assigned t
 
 
 #Permissions on Pages
+Permissions are checked when doing certain actions around the system.
 
 ##Permission Levels
 Every page on the system have four type of permissions:

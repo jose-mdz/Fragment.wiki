@@ -8,6 +8,12 @@ Users may acquire two privileges:
  - **Root**. The user who can do everything on the system.
  - **SysAdmin**. If combined with **root**, enables system configuration.
 
+##Flags
+Users may be flagged with the following attributes:
+- **May Use Backend**. Grants the user permissions to login into the Fragment backend.
+- **Is Banned**. Login is forbidden for the user.
+- **In Trash**. User is no longer in use.
+
 ##Managing Users
 Only **root** users may manage the users catalog.
 

@@ -12,6 +12,7 @@
 
 **Theme Development**
 - [Writing a Theme](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Theme)
+- LogIn mechanism for foreign users
 
 **Reference**
 - [Global Settings](https://github.com/menendezpoo/Fragment/wiki/Global-Settings)

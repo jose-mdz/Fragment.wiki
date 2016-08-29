@@ -20,7 +20,7 @@ Users may be flagged with the following attributes:
 
 ###Changing Passwords
 - **Root** users are able to change password of any user.
-- Other users may only change its own password.
+- Other users may only change their own password.
 
 #Groups
 Groups of users may be constructed in order to control access in a more granular way. 

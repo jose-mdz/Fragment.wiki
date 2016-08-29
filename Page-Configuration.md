@@ -1,7 +1,24 @@
 The page configuration determines its behavior and its children. It is specified on the *Configuration Tab* when you select the page in the page explorer.
 
-**JSON Format**
+- [Configuration Specification](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#configuration-specification)
+- [Fragments](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#fragments)
+- [Settings](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#settings)
+- [Children](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#children)
+
+###JSON Format
 The configuration of the page is stored in JSON format. Notice that this format requires that the format complies with the [JSON standard](http://www.json.org/), which often confuses programmers who omit some required characters.
+
+#Configuration Specification
+The configuration of pages is given in JSON format.
+
+|Value|Type|Default Value|Description|
+|---|---|---|---|
+|fragments|`Fragments`|(Default fragments)| Fragments of specified page|
+|children|`Children`|(Default children)|Specification for children of page|
+|settings|`Settings`|(empty)|Settings for the page (Additional to specified by parent)|
+
+#Fragments
+Fragments are units of HTML that composes different parts of a page.
 
 ##`fragments` Specification
 **Fragments should be expressed as an array**. When expressed as an object, because in JavaScript objects are unsorted dictionaries, you may have unpredictable order of fragments in the page editor.
@@ -19,6 +36,9 @@ By default, when no `fragments` property is specified, a single `html` fragment 
   }
 ]
 ```
+#Children
+Children refers to the pages that belong to the page. Websites have a tree-like structure, where the name child is applied to the nodes that follow a particular node.
+
 ##`children`
 |Value|Type|Default Value|Description|
 |---|---|---|---|
@@ -55,14 +75,7 @@ Settings are values asked to the author of the page. This is useful for customiz
 |options|`array`, `object`|`undefined`|Options when type is `enumeration`|
 |required|`boolean`|`false`|Tells if the setting is required
 
-##Configuration Specification
-The configuration of pages is given in JSON format.
 
-|Value|Type|Default Value|Description|
-|---|---|---|---|
-|fragments|`Fragments`|(Default fragments)| Fragments of specified page|
-|children|`Children`|(Default children)|Specification for children of page|
-|settings|`Settings`|(empty)|Settings for the page (Additional to specified by parent)|
 
 ##Configuration Example
 The following configuration is for the articles section of a website that writes reviews about technology gadgets. 

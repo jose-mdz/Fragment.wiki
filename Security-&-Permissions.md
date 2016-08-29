@@ -36,7 +36,7 @@ Only the **Read** and **Read Children** permissions may be specified for *world*
 There is a special case when a user is owner of a page and doesn't have write permissions. In this case, the user may be able to make changes to the page as long as the page is **not online**. Once the page becomes online, the owner will not longer be able to modify its contents.
 
 ##Default Permissions
-Default permissions of pages may be specified using the [configuration of the page](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration), although, if none specified, the following permissions are the default:
+Default permissions of pages may be specified using the [configuration of the page](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration), although if none specified, the following permissions are the default:
 
 Permission      | Owner | Group | Other | World
 ----------------|-------|-------|-------|-------

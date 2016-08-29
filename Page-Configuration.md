@@ -52,7 +52,6 @@ This is useful for customizing the pages with values that are specific to the ap
 #Children
 Children refers to the pages that belong to the page. Websites have a tree-like structure, where the name child is applied to the nodes that follow a particular node.
 
-##`children`
 |Value|Type|Default Value|Description|
 |---|---|---|---|
 |mayHaveChildren|`boolean`|`true`|Value to specify if children of page may have more children|

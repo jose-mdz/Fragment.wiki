@@ -44,7 +44,7 @@ This is useful for customizing the pages with values that are specific to the ap
 |Value|Type|Default Value|Description|
 |---|---|---|---|
 |name|`string`|(empty)|Name of setting. May be a `strings` value.|
-|type|`string`|`string`|Type of setting: `string`, `boolean` or `enumeration`|
+|type|`string`|`string`|Type of setting: `string`, `boolean`, `number` or `enumeration`|
 |options|`array`, `object`|`undefined`|Options when type is `enumeration`|
 |required|`boolean`|`false`|Tells if the setting is required
 

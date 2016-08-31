@@ -54,6 +54,7 @@ filters     |filter[]           | Filters the result (See About Filters)
 page        |number             | Page Index (Of paginated result) to retrieve
 pageSize    |number             | Page Size (Of paginated result), limited by `Page::SEARCH_MAX_PAGESIZE`
 sortBy      |sort[]             | Sorts the result (See About SortBy)
+randomize   |boolean            | Randomizes the result (Ignores `sortBy`)
 
 **About Fragments**
 

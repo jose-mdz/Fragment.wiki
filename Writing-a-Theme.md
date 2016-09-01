@@ -69,3 +69,6 @@ Prints the following tags:
 Prints the following tags:
 - `<h1>` with title of page
 - `<tag>` for each fragment of page (calls `fragment($key)` function)
+
+###`register_stylesheet($path)`
+Registers a stylesheet to dump in head

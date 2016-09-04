@@ -5,8 +5,10 @@ This settings are stored in the `Setting` table under the ownership:
 
 |Value|Type|Default Value|Description|
 |---|---|---|---|
-|title|`string`|(Empty String)| Title pattern|
 |analytics-account|`string`|(Empty String)| Google Analytics Account (UA-XXX)|
+|home|`string`|(Empty String)| GUID or Id of home page
+|theme|`string`|(Empty String)| Name of the theme to use
+|title|`string`|(Empty String)| Title pattern|
 
 
 ###`title`

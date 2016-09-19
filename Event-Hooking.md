@@ -22,7 +22,6 @@ This means that the event may cancel the action it represents. To cancel the eve
 
 For example, the `before_template_include` cancels the including of the template.
 ```php
-  
    event_register('before_template_include', function(){
      // Cancel template including
      return false;

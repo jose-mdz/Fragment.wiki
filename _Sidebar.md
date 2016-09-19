@@ -16,6 +16,10 @@
 - [Magic Files](https://github.com/menendezpoo/Fragment/wiki/Magic-Files)
 - Log In Mechanism 
 
+**Plugin Development**
+- Writing a Plugin
+- Events
+
 **Reference**
 - [Global Settings](https://github.com/menendezpoo/Fragment/wiki/Global-Settings)
 - [File](https://github.com/menendezpoo/Fragment/wiki/File)

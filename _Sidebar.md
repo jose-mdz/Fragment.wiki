@@ -14,11 +14,11 @@
 - [Writing a Theme](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Theme)
 - [Templates API](https://github.com/menendezpoo/Fragment/wiki/Templates-Available-API)
 - [Magic Files](https://github.com/menendezpoo/Fragment/wiki/Magic-Files)
+- [Event Hooking](https://github.com/menendezpoo/Fragment/wiki/Event-Hooking)
 - Log In Mechanism 
 
 **Plugin Development**
 - Writing a Plugin
-- [Event Hooking](https://github.com/menendezpoo/Fragment/wiki/Event-Hooking)
 
 **Reference**
 - [Global Settings](https://github.com/menendezpoo/Fragment/wiki/Global-Settings)

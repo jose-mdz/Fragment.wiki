@@ -45,10 +45,16 @@ Use this method to append additional configuration settings requests globally.
 **Return**: `IGlobalConfigurationSettings`
 Note: The `icon` part of the `IGlobalConfigurationSettings` object must be a static property of `LinearIconItem`
 ```php
+/**
+ * Ask for hometown and birthday in Global Settings
+ */
 register_event('get_global_configuration_settings', function(){
   return array(
     'hometown' => {
       'icon' => 'home'
+    },
+    'birthday' => {
+      'icon' => 'cake'
     }
   );
 });

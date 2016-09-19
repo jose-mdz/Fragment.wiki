@@ -32,6 +32,8 @@ For example, the `before_template_include` cancels the including of the template
 ##before_template_include
 You can alter the name of the template being used, by changing the value of the `$GLOBALS['template']` variable.
 
+**Cancel behavior:** Cancels the include of the template. Dispatch will print no output by itself.
+
 ##before_theme_choose
 You can use this event to alter the way Fragment chooses a theme. You just have to alter the `$GLOBALS['fragment-theme']` variable.
 

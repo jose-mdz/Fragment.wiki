@@ -12,7 +12,8 @@
 
 **Theme Development**
 - [Writing a Theme](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Theme)
-- [Templates Available API](https://github.com/menendezpoo/Fragment/wiki/Templates-Available-API)
+- [Templates API](https://github.com/menendezpoo/Fragment/wiki/Templates-Available-API)
+- [Magic Files](https://github.com/menendezpoo/Fragment/wiki/Magic-Files)
 - Log In Mechanism 
 
 **Reference**

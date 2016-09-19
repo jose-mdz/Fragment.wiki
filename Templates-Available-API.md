@@ -1,6 +1,28 @@
-#Available API on templates
+When writing a template you have a full set of capabilities ready to give you efficient CMS functionality and deliver awesome behavior.
 
-##Global variables
+**Global Variables**
+
+Name          | Type          | Description
+--------------|---------------|-------------
+[`$page`](/)|[Page](https://github.com/menendezpoo/Fragment/wiki/Page)|The page being rendered
+[`$fragments`](/)|[FragmentData[]](https://github.com/menendezpoo/Fragment/wiki/Fragment)|Fragments of page 
+[`$settings`](/)|[Page](https://github.com/menendezpoo/Fragment/wiki/Setting)|Settings of the page
+[`$config`](/)|array|Configuration of the page
+
+
+**Functions**
+
+Name          | Returns       | Description
+--------------|---------------|-------------
+[`fragment($key)`](/)|void|Renders the given fragment
+[`head()`](/)|void|Renders tags for <head>
+[`page()`](/)|void|Renders page's body
+[`register_stylesheet($path)`](/)|void|Registers a stylesheet for rendering
+[`register_script($path)`](/)|void|Registers a script file for rendering
+[`register_script_source($script)`](/)|void|Registers JavaScript to be executed
+
+
+#Global variables
 For convenience, there key data is available through the `$GLOBALS` array of PHP.
 
 ###`page`

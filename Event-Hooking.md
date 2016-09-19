@@ -42,8 +42,11 @@ You can use this event to alter the way Fragment chooses a theme. You just have 
 
 ##get_global_configuration_settings
 Use this method to append additional configuration settings requests globally.
+
 **Return**: `IGlobalConfigurationSettings`
-Note: The `icon` part of the `IGlobalConfigurationSettings` object must be a static property of `LinearIconItem`
+
+**Note**: The `icon` part of the `IGlobalConfigurationSettings` object must be a static property of `LinearIconItem`
+
 ```php
 /**
  * Ask for hometown and birthday in Global Settings

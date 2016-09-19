@@ -18,7 +18,7 @@
 
 **Plugin Development**
 - Writing a Plugin
-- Events
+- [Event Hooking](https://github.com/menendezpoo/Fragment/wiki/Event-Hooking)
 
 **Reference**
 - [Global Settings](https://github.com/menendezpoo/Fragment/wiki/Global-Settings)

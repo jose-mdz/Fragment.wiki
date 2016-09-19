@@ -17,8 +17,22 @@ before_theme_choose          | No          | Before the theme is selected
 dispatch_initialized         | No          | Dispatcher has been initialized
 dispatch_finalized           | No          | Dispatcher has been finalized
 
+#Cancellable Events
+This means that the event may cancel the action it represents. To cancel the event, the result of the event must be **`false`**.
+
+For example, the `before_template_include` cancels the including of the template.
+```php
+<?php 
+  
+   event_register('before_template_include', function(){
+     // Cancel template including
+     return false;
+   });
+```
+
+
 ##before_template_include
-You can alter the name of the template being used, by changing the value of the `$GLOBALS['template']` varible.
+You can alter the name of the template being used, by changing the value of the `$GLOBALS['template']` variable.
 
 ##before_theme_choose
 You can use this event to alter the way Fragment chooses a theme. You just have to alter the `$GLOBALS['fragment-theme']` variable.

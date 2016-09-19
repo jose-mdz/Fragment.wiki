@@ -1,4 +1,5 @@
 **Getting Started**
+- 3 Minute Install
 - Prequisites
 - Install Fragment
 - Install a Theme

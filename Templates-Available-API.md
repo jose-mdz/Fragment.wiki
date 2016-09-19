@@ -50,7 +50,7 @@ Associative Array of `Setting` objects with settings of the page. The array is i
 ###`config`
 Associative Array containing the configuration of the page.
 
-##Functions
+#Functions
 
 ###`fragment($key)`
 Prints the fragment of the specified key (if present on `$fragments` array). 

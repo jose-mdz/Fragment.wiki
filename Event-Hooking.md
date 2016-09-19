@@ -18,6 +18,7 @@ before_template_include      | Yes         | After the template is included
 before_theme_choose          | No          | Before the theme is selected
 dispatch_initialized         | No          | Dispatcher has been initialized
 dispatch_finalized           | No          | Dispatcher has been finalized
+get_global_configuration_settings|No       | Gets additional global configuration settings
 
 
 #Cancellable Events
@@ -39,3 +40,16 @@ You can alter the name of the template being used, by changing the value of the 
 ##before_theme_choose
 You can use this event to alter the way Fragment chooses a theme. You just have to alter the `$GLOBALS['fragment-theme']` variable.
 
+##get_global_configuration_settings
+Use this method to append additional configuration settings requests globally.
+**Return**: `IGlobalConfigurationSettings`
+Note: The `icon` part of the `IGlobalConfigurationSettings` object must be a static property of `LinearIconItem`
+```php
+register_event('get_global_configuration_settings', function(){
+  return array(
+    'hometown' => {
+      'icon' => 'home'
+    }
+  );
+});
+```

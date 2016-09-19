@@ -1,4 +1,9 @@
-When writing a template you have a full set of capabilities ready to give you efficient CMS functionality and deliver awesome behavior.
+#The Dispatch
+The Dispatch is the process of printing out HTML to form a page. This process is called automatically every time a web page is requested. 
+
+The `.htaccess` of the default Fragment installation declares that **every resource that is not physically present** will be sent to *the dispatch*.
+
+When writing a template you have access to a inherent API that allows you to handle and control the HTML output of the page.
 
 **Global Variables**
 

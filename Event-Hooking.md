@@ -2,12 +2,14 @@ Fragment plugins allows you to hook to system events.
 
 Event Name                   | Cancellable | Occurs
 -----------------------------|-------------|------------------------------------
+after_head_include           | Yes         |
 after_page_load              | No          | After `$page` object has loaded
 after_render_head            | No          | After `head()` ends printing
 after_scripts_print          | No          | 
 after_settings_print         | No          |
 after_template_include       | No          | After the template is included
 after_theme_choose           | No          | After the theme is selected
+before_head_include          | Yes         |
 before_page_load             | No          | Before `$page` object is loaded
 before_render_head           | No          | Before `head()` starts printing
 before_scripts_print         | No          | 
@@ -16,6 +18,7 @@ before_template_include      | Yes         | After the template is included
 before_theme_choose          | No          | Before the theme is selected
 dispatch_initialized         | No          | Dispatcher has been initialized
 dispatch_finalized           | No          | Dispatcher has been finalized
+
 
 #Cancellable Events
 This means that the event may cancel the action it represents. To cancel the event, the result of the event must be **`false`**.

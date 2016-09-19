@@ -12,7 +12,7 @@ before_page_load             | No          | Before `$page` object is loaded
 before_render_head           | No          | Before `head()` starts printing
 before_scripts_print         | No          | 
 before_settings_print        | No          |
-before_template_include      | No          | After the template is included
+before_template_include      | Yes         | After the template is included
 before_theme_choose          | No          | Before the theme is selected
 dispatch_initialized         | No          | Dispatcher has been initialized
 dispatch_finalized           | No          | Dispatcher has been finalized

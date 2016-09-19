@@ -19,3 +19,12 @@ The theme presents `page` objects by using *Templates* which are PHP files with 
 **⚠️ Collision on `<head>` tags**
 <br>We **strongly** suggest to review the `head()` specification to avoid tag collision or misuse.
 
+#Templates
+Templates are PHP documents that are used to render a specific page. You may have as many templates as you want in your theme, and the name of the template must match the one in the `page` record on the database.
+
+#Dispatch
+The Dispatch is the process of printing out HTML to form a page. This process is called automatically every time a web page is requested. 
+
+The `.htaccess` of the default Fragment installation declares that **every resource that is not physically present** will be sent to *the dispatch*.
+
+When writing a template you have access to a inherent API that allows you to handle and control the HTML output of the page.

@@ -12,6 +12,7 @@ before_render_head           | No          | Before `head()` starts printing
 before_scripts_print         | No          | 
 before_settings_print        | No          |
 before_theme_choose          | No          | Before the theme is selected
+dispatch_initialized         | No          | Dispatcher has been initialized
 
 
 ##before_theme_choose

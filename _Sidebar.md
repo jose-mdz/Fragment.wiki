@@ -37,4 +37,5 @@
 **Contributing**
 - What to contribute
 - Become part of the team
+- Help with language translation
 - [Roadmap](https://github.com/menendezpoo/Fragment/wiki/Roadmap)

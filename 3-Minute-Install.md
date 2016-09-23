@@ -1,1 +1,18 @@
-Step 1
+#Step 1: Download Fragment
+- Make sure you [Download Latest Stable Version (v0.0.1)](https://github.com/menendezpoo/Fragment/releases/download/v0.0.1/fragment.zip)
+- Unzip the downloaded release. All the version is in a directory called `fragment`
+
+#Step 2: Upload
+- Upload all the `/fragment` folder to your site.
+- Make sure you uploaded on the root of your public directory.
+
+#Step 3: Run Install Wizard
+- Go to http://yoursite.com/fragment
+- Follow  Wizard Instructions
+- Use the `root` password you chose to sign in.
+- Take a look around the backend.
+
+#Your all set.
+- Test the *Lorem Ipsum* at http://yoursite.com
+- You are ready to [install](https://github.com/menendezpoo/Fragment/wiki/Installing-Themes) or [write](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Theme) a theme.
+

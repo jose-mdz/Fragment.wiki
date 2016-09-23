@@ -3,7 +3,7 @@
 - [Prequisites](https://github.com/menendezpoo/Fragment/wiki/Prequisites)
 - [Installing Fragment](https://github.com/menendezpoo/Fragment/wiki/Installing-Fragment)
 - [Installing Themes](https://github.com/menendezpoo/Fragment/wiki/Installing-Themes)
-- Set up the site
+- [Installing Plugins](https://github.com/menendezpoo/Fragment/wiki/Installing-Plugins)
 
 **Configuration**
 - [Users & Groups](https://github.com/menendezpoo/Fragment/wiki/Users-&-Groups)

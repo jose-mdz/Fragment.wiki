@@ -18,3 +18,6 @@ Make sure you check our [Prequisites](https://github.com/menendezpoo/Fragment/wi
 - Test the *Lorem Ipsum* at http://yoursite.com
 - You are ready to [install](https://github.com/menendezpoo/Fragment/wiki/Installing-Themes) or [write](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Theme) a theme.
 
+###Having any Trouble?
+- Check our full [Install Guide](https://github.com/menendezpoo/Fragment/wiki/Installing-Fragment)
+- Go to our [Troubleshooting Guide](https://github.com/menendezpoo/Fragment/wiki/Troubleshoting)

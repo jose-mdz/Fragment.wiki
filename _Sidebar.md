@@ -37,7 +37,6 @@
 - [Install Wizard](https://github.com/menendezpoo/Fragment/wiki/Install-Wizard)
 
 **Contributing**
-- Become part of the team
-- Language translation
 - [Roadmap](https://github.com/menendezpoo/Fragment/wiki/Roadmap)
+- [Translations](https://github.com/menendezpoo/Fragment/wiki/Translations)
 - [How to Contribute](https://github.com/menendezpoo/Fragment/wiki/How-to-Contribute)

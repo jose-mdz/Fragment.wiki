@@ -34,6 +34,7 @@
 
 **Backend Development**
 - [Creating Fragment Adapters](https://github.com/menendezpoo/Fragment/wiki/Creating-Fragment-Adapters)
+- [Install Wizard](https://github.com/menendezpoo/Fragment/wiki/Install-Wizard)
 
 **Contributing**
 - What to contribute

@@ -1,3 +1,5 @@
+Make sure you check our [Prequisites](https://github.com/menendezpoo/Fragment/wiki/Prequisites)
+
 #Step 1: Download Fragment
 - Make sure you [Download Latest Stable Version (v0.0.1)](https://github.com/menendezpoo/Fragment/releases/download/v0.0.1/fragment.zip)
 - Unzip the downloaded release. All the version is in a directory called `fragment`

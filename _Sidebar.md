@@ -1,5 +1,5 @@
 **Getting Started**
-- 3 Minute Install
+- [3 Minute Install](https://github.com/menendezpoo/Fragment/wiki/3-Minute-Install)
 - Prequisites
 - Install Fragment
 - Install a Theme

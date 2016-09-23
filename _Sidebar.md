@@ -1,6 +1,6 @@
 **Getting Started**
 - [3 Minute Install](https://github.com/menendezpoo/Fragment/wiki/3-Minute-Install)
-- Prequisites
+- [Prequisites](https://github.com/menendezpoo/Fragment/wiki/Prequisites)
 - Install Fragment
 - Install a Theme
 - Set up the site

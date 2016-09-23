@@ -12,7 +12,7 @@
 - Use the `root` password you chose to sign in.
 - Take a look around the backend.
 
-#Your all set.
+#You are all set.
 - Test the *Lorem Ipsum* at http://yoursite.com
 - You are ready to [install](https://github.com/menendezpoo/Fragment/wiki/Installing-Themes) or [write](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Theme) a theme.
 

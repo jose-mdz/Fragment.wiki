@@ -20,7 +20,7 @@
 - Log In Mechanism 
 
 **Plugin Development**
-- Writing a Plugin
+- [Writing a Plugin](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Plugin)
 
 **Reference**
 - [Global Settings](https://github.com/menendezpoo/Fragment/wiki/Global-Settings)

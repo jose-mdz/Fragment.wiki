@@ -1,0 +1,2 @@
+- Check mod_rewrite is enabled on your server
+- Check .htaccess is present and contains the Fragment redirects

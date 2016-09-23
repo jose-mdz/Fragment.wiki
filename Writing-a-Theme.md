@@ -16,6 +16,22 @@ The theme presents `page` objects by using *Templates* which are PHP files with 
 </html>
 ```
 
+Of course, the not-very-exciting output would be something like this:
+```html
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+</head>
+<body>
+ <h1>Home</h1>
+ <div class="fragment body">Lorem Ipsum</div>
+</body>
+</html>
+```
+
 **⚠️ Collision on `<head>` tags**
 <br>We **strongly** suggest to review the `head()` specification to avoid tag collision or misuse.
 

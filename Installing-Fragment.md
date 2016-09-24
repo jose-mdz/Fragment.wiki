@@ -15,6 +15,7 @@ Fragment is delivered on a single folder, called `fragment`. A typical public ht
 
 The `fragment/` folder contains all the files fragment needs to run, with one exception: `.htaccess` file. This file is usually created by the [Install Wizard](https://github.com/menendezpoo/Fragment/wiki/3-Minute-Install), depending on permissions.
 
+Inside the `fragment/` folder you will find a well planned structure of directories that helps keep things organized:
 ```
 📁 html/                 Your public html folder
   📁 fragment/           Fragment installation folder
@@ -83,4 +84,9 @@ Learn more about
 - [Installing Plugins](https://github.com/menendezpoo/Fragment/wiki/Installing-Plugins)
 - [Writing Plugins](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Plugin)
 
+# Copying the `fragment/` Folder
+- A typical release is a *zip* file containing a folder named *fragment*.
+- Copy this folder to your public html folder.
+- Make sure PHP has write permissions on this folder.
 
+# Creating a `config.php` File

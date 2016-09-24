@@ -1,9 +1,10 @@
-This is a guide for manually installing Fragment.
+This is a guide for manually installing Fragment. You can get it done automatically using our [3 Minute Install](https://github.com/menendezpoo/Fragment/wiki/3-Minute-Install).
 
 - [1. Understanding the File Structure](#)
 - [2. Copying `fragment/` Folder](#)
 - [3. Copying the `.htaccess file`](#)
 - [4. Creating a `config.php` file](#)
+
 
 #Understanding the File Structure
 Fragment is delivered on a single folder, called `fragment`. A typical public html folder would look like this:

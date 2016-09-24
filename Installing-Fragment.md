@@ -1,10 +1,12 @@
-This is a guide for manually installing Fragment. You can get it done automatically using our [3 Minute Install](https://github.com/menendezpoo/Fragment/wiki/3-Minute-Install).
+This is a guide for manually installing Fragment. 
+
+You can get it done automatically using our [3 Minute Install](https://github.com/menendezpoo/Fragment/wiki/3-Minute-Install).
 
 - [1. Understanding the File Structure](#)
 - [2. Copying `fragment/` Folder](#)
 - [3. Copying the `.htaccess file`](#)
 - [4. Creating a `config.php` file](#)
-
+- [5. Installing Database](#)
 
 #Understanding the File Structure
 Fragment is delivered on a single folder, called `fragment`. A typical public html folder would look like this:
@@ -98,3 +100,11 @@ define('FG_DB_HOST', 'host');
 /** Language to use in fragment */
 define('FG_LANG', 'en');");
 ```
+
+# Installing Database
+There are two files of SQL that should be run after initial setup:
+
+Both files are located in `fragment/files/install/`
+- `fragment.sql` Contains tables structure
+- `initial.sql` Contains initial records 
+

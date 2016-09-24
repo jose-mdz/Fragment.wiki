@@ -34,34 +34,53 @@ This file has all the *mod_rewrite* instructions to make fragment work at reques
 - If yes, then send the physical file.
 - If no, then use the [Fragment Dispatch](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Theme#dispatch)
 
+## The `fragment/` Folder
+This is the only folder you need in your site in order to run fragment. Its contents are specially crafted to host different parts of the system.
+
 ## The `config.php` File
 This file stores the most basic configuration data Fragment needs in order to run. When this file is not present or incomplete, the [Install Wizard](https://github.com/menendezpoo/Fragment/wiki/3-Minute-Install) will be launched.
 
 A typical `config.php` file would look like this:
 ```php
-**
+<?php
+/**
  * Fragment Configuration File
- * Automatically created: $stamp
+ * Automatically created: 00/Jan/0000 00:00
  */
 
 /** MySQL database name */
 define('FG_DB_NAME', 'database_name');
 
-/** MySQL database name */
+/** MySQL database user name */
 define('FG_DB_USER', 'username');
 
-/** MySQL database name */
+/** MySQL database password */
 define('FG_DB_PASSWORD', 'password');
 
-/** MySQL database name */
+/** MySQL database host */
 define('FG_DB_HOST', 'host');
 
 /** Language to use in fragment */
 define('FG_LANG', 'en');");
 ```
 
-## The `fragment/` Folder
+This file is creating automatically when running the Install Wizard, but you may create or modify it by hand.
+
 ## The `latte/` Folder
-## The `plugins/` Folder
+This folder contains all the scripts and code needed to run the fragment core. [Latte](com/menendezpoo) is a robust application framework that allows Fragment developers to be efficient and productive.
+
 ## The `themes/` Folder
+Themes are the way you customize the website. A theme must be contained in a directory, which will be the theme's name.
+
+Learn more about
+- [Installing Themes](https://github.com/menendezpoo/Fragment/wiki/Installing-Themes)
+- [Writing Plugins](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Theme)
+
+## The `plugins/` Folder
+This is the folder where plugins are located. A plugin must be contained in a directory, which will be the plugin's name. 
+
+Learn more about
+- [Installing Plugins](https://github.com/menendezpoo/Fragment/wiki/Installing-Plugins)
+- [Writing Plugins](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Plugin)
+
 

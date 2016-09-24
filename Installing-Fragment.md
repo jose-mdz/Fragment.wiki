@@ -41,30 +41,6 @@ This is the only folder you need in your site in order to run fragment. Its cont
 ## The `config.php` File
 This file stores the most basic configuration data Fragment needs in order to run. When this file is not present or incomplete, the [Install Wizard](https://github.com/menendezpoo/Fragment/wiki/3-Minute-Install) will be launched.
 
-A typical `config.php` file would look like this:
-```php
-<?php
-/**
- * Fragment Configuration File
- * Automatically created: 00/Jan/0000 00:00
- */
-
-/** MySQL database name */
-define('FG_DB_NAME', 'database_name');
-
-/** MySQL database user name */
-define('FG_DB_USER', 'username');
-
-/** MySQL database password */
-define('FG_DB_PASSWORD', 'password');
-
-/** MySQL database host */
-define('FG_DB_HOST', 'host');
-
-/** Language to use in fragment */
-define('FG_LANG', 'en');");
-```
-
 This file is creating automatically when running the Install Wizard, but you may create or modify it by hand.
 
 ## The `latte/` Folder
@@ -93,5 +69,31 @@ Learn more about
 - You can find the source for the .htaccess in
   - /fragment/files/install/htaccess_original.txt
 - Be careful when editing this file, try to rely on fragment's dispatch feature model.
+- **Note** Some operating systems will automatically hide files which starts with a period. This files may get lost in copies or transfers.
 
 # Creating a config.php File
+It goes directly in the `fragment/` folder.
+
+A typical `config.php` file would look like this:
+```php
+<?php
+/**
+ * Fragment Configuration File
+ * Automatically created: 00/Jan/0000 00:00
+ */
+
+/** MySQL database name */
+define('FG_DB_NAME', 'database_name');
+
+/** MySQL database user name */
+define('FG_DB_USER', 'username');
+
+/** MySQL database password */
+define('FG_DB_PASSWORD', 'password');
+
+/** MySQL database host */
+define('FG_DB_HOST', 'host');
+
+/** Language to use in fragment */
+define('FG_LANG', 'en');");
+```

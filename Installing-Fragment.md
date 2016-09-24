@@ -84,12 +84,14 @@ Learn more about
 - [Installing Plugins](https://github.com/menendezpoo/Fragment/wiki/Installing-Plugins)
 - [Writing Plugins](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Plugin)
 
-# Copying the `fragment/` Folder
+# Copying the fragment/ Folder
 - A typical release is a *zip* file containing a folder named *fragment*.
 - Copy this folder to your public html folder.
 - Make sure PHP has write permissions on this folder.
 
-# Copying the `.htaccess` File
+# Copying the .htaccess File
+- You can find the source for the .htaccess in
+  - /fragment/files/install/htaccess_original.txt
+- Be careful when editing this file, try to rely on fragment's dispatch feature model.
 
-
-# Creating a `config.php` File
+# Creating a config.php File

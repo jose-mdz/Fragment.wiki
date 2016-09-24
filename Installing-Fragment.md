@@ -2,8 +2,8 @@ This is a guide for manually installing Fragment.
 
 - [1. Understanding the File Structure](#)
 - [2. Copying `fragment/` Folder](#)
-- [3. Creating a `config.php` file](#)
-- [4. Copying the `.htaccess file`](#)
+- [3. Copying the `.htaccess file`](#)
+- [4. Creating a `config.php` file](#)
 
 #Understanding the File Structure
 Fragment is delivered on a single folder, called `fragment`. A typical public html folder would look like this:
@@ -88,5 +88,8 @@ Learn more about
 - A typical release is a *zip* file containing a folder named *fragment*.
 - Copy this folder to your public html folder.
 - Make sure PHP has write permissions on this folder.
+
+# Copying the `.htaccess` File
+
 
 # Creating a `config.php` File

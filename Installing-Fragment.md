@@ -1,6 +1,5 @@
-This is a guide for manually installing Fragment. 
-
-You can get it done automatically using our [3 Minute Install](https://github.com/menendezpoo/Fragment/wiki/3-Minute-Install).
+- This is a guide for manually installing Fragment. 
+- You can get it done automatically using our [3 Minute Install](https://github.com/menendezpoo/Fragment/wiki/3-Minute-Install).
 
 - [1. Understanding the File Structure](#)
 - [2. Copying `fragment/` Folder](#)

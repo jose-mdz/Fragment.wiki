@@ -16,7 +16,7 @@ Users may be flagged with the following attributes:
 
 ##Managing Users
 - Only **root** users may manage the users catalog.
-- When inserting users, the *May User Backend* attribute is granted.
+- When inserting users, the *May Use Backend* attribute is automatically granted.
 
 ###Changing Passwords
 - **Root** users are able to change password of any user.
@@ -25,4 +25,8 @@ Users may be flagged with the following attributes:
 #Groups
 Groups of users may be constructed in order to control access in a more granular way. 
 
-Only **root** users may create groups and manage them.
+¿How groups help manage access?
+- Groups may contain users
+- Files may belong to a group
+- Files have a special set of permissions specially for its group
+- Only **root** users may create groups and manage them.

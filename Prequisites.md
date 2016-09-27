@@ -14,3 +14,6 @@ Fragment is currently designed to be used by Web Developers who want to have thi
   - CSS
   - JavaScript
 - PHP Basics
+
+# Environment 
+The product has not been tested on Windows.

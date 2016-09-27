@@ -1,5 +1,20 @@
 Fragment handles a user based role system for granting access to different features.
 
+- About Users
+  - How to Create a new User
+  - How to Change the Password of a User
+  - How to Ban a User
+  - User Privileges
+  - User Flags
+- About Groups
+  - How to Create A Group
+  - Adding Users to a Group
+  - Removing Users from a Group
+  - Deleting a Group
+- Example 1: Settings for a simple Blog
+- Example 2: Settings for a News Blog
+- Example 3: Settings for a Product Catalog
+
 #Users
 As in any other system, users are the mechanism for granting permissions and controlling roles.
 

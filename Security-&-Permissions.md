@@ -8,10 +8,7 @@ In order to regulate access to pages and its contents, permissions were designed
   - Access Modes
   - Default Permissions
   - How Pages Inherit Permissions
-- Example 1: Settings for a Simple Blog
-- Example 2: Settings for a News Blog
-- Example 3: Settings for a Product Catalog
-- Example 4: Settings for a Site with Private Content for Members
+
 
 All pages have a user *owner* and a *group*. By default all pages are assigned to the "System" group; and belong to the user who created them.
 

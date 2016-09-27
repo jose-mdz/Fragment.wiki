@@ -1,0 +1,4 @@
+- Example 1: Settings for a Simple Blog
+- Example 2: Settings for a News Blog
+- Example 3: Settings for a Product Catalog
+- Example 4: Settings for a Site with Private Content for Members

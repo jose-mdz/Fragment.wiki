@@ -1,3 +1,10 @@
+- Theme Folder
+- The Dispatch
+- Templates
+  - Example 1: Loading Options
+  - Example 2: Loading List
+
+
 Themes are composed by all the files that give the site visual presentation. This files are usually PHP, CSS and JavaScript files. Themes are located in the following path of your installation:
 
 `/fragment/themes/name-of-your-theme`

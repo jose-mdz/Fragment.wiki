@@ -1,5 +1,6 @@
 The page configuration determines its behavior and its children. It is specified on the *Configuration Tab* when you select the page in the page explorer.
 
+- [Configuring Pages](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#configuring-pages)
 - [Configuration Specification](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#configuration-specification)
 - [Fragments](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#fragments)
 - [Settings](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#settings)

@@ -10,6 +10,7 @@
 - [Security & Permissions](https://github.com/menendezpoo/Fragment/wiki/Security-&-Permissions)
 - [Page Configuration](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration)
 - [Built In Fragments](https://github.com/menendezpoo/Fragment/wiki/Built-In-Fragments)
+- [Configuration Examples](https://github.com/menendezpoo/Fragment/wiki/Configuration-Examples)
 - [Troubleshooting](https://github.com/menendezpoo/Fragment/wiki/Troubleshooting)
 
 **Theme Development**

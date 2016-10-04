@@ -197,10 +197,12 @@ Prints the following tags:
 - `<tag>` for each fragment of page (calls `fragment($key)` function)
 
 ## `register_script($path, $relative)`
+Registers a script path to be rendered at the bottom of the body.
 
 ## `register_script_source($path)`
+Registers script code to be rendered at the bottom of the body.
 
 ## `register_stylesheet($path, $relative)`
-Registers a stylesheet to dump in head
+Registers a stylesheet to be rendered in the head of the document.
 
 ## `scripts()`

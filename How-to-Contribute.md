@@ -1,5 +1,5 @@
 - Make a Fork
-- [Making a Release](https://github.com/menendezpoo/Fragment/wiki/How-to-Contribute#Making-a-Release)
+- [Making a Release](#making-a-release)
 
 #Making a Release
 

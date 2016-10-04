@@ -58,8 +58,16 @@ You may change page configuration using the "Configuration" tab when the page is
 </html>
 ```
 
-###`fragments`
-Associative Array of `Fragment` objects with fragments of the page. The array is indexed by the `name` property of the `Fragment`.
+###`$fragments`
+Associative Array of [Fragment](/menendezpoo/Fragment/wiki/Fragment) objects with fragments of the page. The array is indexed by the `name` property of the `Fragment`.
+
+```php
+// Gets the gallery fragment
+$gallery = $fragments['product-photos']['record'];
+
+// Print the fragment
+echo $gallery->value;
+```
 
 ###`settings`
 Associative Array of `Setting` objects with settings of the page. The array is indexed by the `name` property of the `Setting`

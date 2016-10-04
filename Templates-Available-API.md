@@ -100,7 +100,7 @@ Parent of the [Page](/menendezpoo/Fragment/wiki/Page) being rendered. This varia
 </html>
 ```
 
-##`settings`
+##`$settings`
 Associative Array of `Setting` objects with settings of the page. The array is indexed by the `name` property of the `Setting`.
 
 **Example 1**. Assume this is the configuration of the page.
@@ -111,6 +111,11 @@ Associative Array of `Setting` objects with settings of the page. The array is i
    "key": "device-type",
    "name": "Device Type",
    "type": "string" 
+  },
+  {
+   "key": "brand",
+   "name": "Brand Name",
+   "type": "string"
   }
  ]
 }
@@ -126,6 +131,31 @@ This is the code that could happen in the template:
 </html>
 ```
 ## `$settings_json`
+This object contains all the settings of the page, including those who were inherited from a parent page, even if there is no value for the setting.
+
+**Example 1**. Print all the settings of the page.
+```php
+// Scan settings in json
+foreach($settings_json as $json){
+
+  // Key of setting (i.e., "brand")
+  $key = $json['key'];
+
+  // Get value
+  if(isset($settings[$key])){
+    $value = $settings[$key]->value;
+  }else{
+    $value = "(none)";
+  }
+
+  // Check if setting present
+  if(isset($settings[$json['key
+  
+  // Print setting and value
+  echo $json['name'] . ' = ' . $value;
+
+}
+```
 
 ## `$template`
 Contains the name of the template being used to dispatch the page.

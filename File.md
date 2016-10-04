@@ -1,5 +1,9 @@
 This table stores data about files.
 
+- Files may be stored on a S3 service
+- Files may have owners
+
+
 # Database
 
 Field             | Type          | Description
@@ -22,12 +26,23 @@ height            | int           | If image, height in pixels
 
 # PHP Record
 
-S|Method                                       | Returns       | Description
--|---------------------------------------------|---------------|----------------------------
-S| [generateGUID()](#generateguid)             | string        | Generates a file GUID
-S| [byGuids($guids)](#byguidsguids)            | File[]        | Gets files by specified GUIDs
-S| [byOwners($names, $ids)](#byownersnamesids) | File[]        | Gets files by owners data
-S| [byOwner($name, $id)](#byownernameid)       | File[]        | Gets files by owner data
-S| [byRecords($records)](#byrecordsrecords)    | File[]        | Gets files of specified records
+   |Method                                       | Returns       | Description
+---|---------------------------------------------|---------------|----------------------------
+S  | [generateGUID()](#generateguid)             | string        | Generates a file GUID
+S  | [byGuids($guids)](#byguidsguids)            | File[]        | Gets files by specified GUIDs
+S  | [byOwners($names, $ids)](#byownersnamesids) | File[]        | Gets files by owners data
+S  | [byOwner($name, $id)](#byownernameid)       | File[]        | Gets files by owner data
+S  | [byRecords($records)](#byrecordsrecords)    | File[]        | Gets files of specified records
+S  | [byRecord($record)](#byrecordrecord)        | File[]        | Gets files of specified record
+   | [canIEdit()](#caniedit)                     | boolean       | Indicates if logged user may edit file
+   | [deleteChildren()](#deletechildren)         | void          | Deletes the children definetly
+   | [getOwner()](#getowner)                     | DataRecord    | Gets the owner of the file
+   | [getOwnerPage()](#getownerpage)             | Page          | Gets the owner page (if any)
+   | [getPhysicalPath()](#getphysicalpath)       | string        | Gets the physical path of file (If no S3)
+   | [getS3()](#gets3)                           | S3            | Gets the S3 object
+   | [getUrl()](#geturl)                         | string        | Gets the download URL of file
+   | [isOnS3()](#isons3)                         | boolean       | Indicates if file is in S3
+   | [physicalRemove()](#physicalRemove)         | void          | Removes physical file (If no S3)
+   | [sendToPhysicalTrash()](#sendtophysicaltrash)| void         | Sends physical file to trash
 
 # TypeScript Record

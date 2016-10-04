@@ -24,6 +24,7 @@
 - [Writing a Plugin](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Plugin)
 
 **Reference**
+- [Concepts](https://github.com/menendezpoo/Fragment/wiki/Concepts)
 - [Global Settings](https://github.com/menendezpoo/Fragment/wiki/Global-Settings)
 - [File](https://github.com/menendezpoo/Fragment/wiki/File)
 - [Fragment](https://github.com/menendezpoo/Fragment/wiki/Fragment)

@@ -26,7 +26,7 @@ height            | int           | If image, height in pixels
 
 # PHP Record
 
-   |Method                                       | Returns       | Description
+   | Method                                      | Returns       | Description
 ---|---------------------------------------------|---------------|----------------------------
 S  | [generateGUID()](#generateguid)             | string        | Generates a file GUID
 S  | [byGuids($guids)](#byguidsguids)            | File[]        | Gets files by specified GUIDs
@@ -46,3 +46,16 @@ S  | [byRecord($record)](#byrecordrecord)        | File[]        | Gets files of
    | [sendToPhysicalTrash()](#sendtophysicaltrash)| void         | Sends physical file to trash
 
 # TypeScript Record
+
+   | Member                                      | Returns       | Description
+---|---------------------------------------------|---------------|----------------------------
+S  | [extensionOf(name)](#extensionOfname)       | string        | Gets the extension of passed name
+S  | [isImageExtension(e)](#isImageExtensione)   | boolean       | Indicates if the extension is of image
+S  | [humanSizeOf(size)](#humansizeofsize)       | number        | Gets the human size of specified bytes
+   | [createThumbChild()](#createThumbChild)     | void          | Creates a thumb of the file (If image)
+   | [getChildByKey(key)](#getChildByKeykey)     | File          | Gets the child of passed key
+F  | [children](#children)                       | File[]        | Children of the file
+P  | [extension](#extension)                     | string        | Gets the extension of file
+P  | [humanSize](#humansize)                     | string        | Gets the human size of bytes
+P  | [isImage](#isimage)                         | boolean       | Indicates if the file is an image
+P  | [url](#url)                                 | string        | Gets the download URL

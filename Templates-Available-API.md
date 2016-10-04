@@ -25,7 +25,7 @@ Name                                  | Returns       | Description
 [`register_stylesheet($path)`](/)     | void          | Registers a stylesheet for rendering
 [`register_script($path)`](/)         | void          | Registers a script file for rendering
 [`register_script_source($script)`](/)| void          | Registers JavaScript to be executed
-
+[`scripts`](#)                        | void          | Renders the scripts of the document
 
 #Global variables
 For convenience, there key data is available through the `$GLOBALS` array of PHP.
@@ -183,16 +183,24 @@ e.g.
 </div>
 ```
 
-###`head()`
+## `fragment($key)`
+
+## `head()`
 Prints the following tags:
 - `<title>` for title of page
 - `<meta http-equiv="Content-Type">` for UTF-8 encoding
 - `<script>` for Google Analytics Account
 
-###`page()`
+## `page()`
 Prints the following tags:
 - `<h1>` with title of page
 - `<tag>` for each fragment of page (calls `fragment($key)` function)
 
-###`register_stylesheet($path)`
+## `register_script($path, $relative)`
+
+## `register_script_source($path)`
+
+## `register_stylesheet($path, $relative)`
 Registers a stylesheet to dump in head
+
+## `scripts()`

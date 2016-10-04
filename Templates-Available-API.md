@@ -2,29 +2,29 @@ When writing a template you have access to a inherent API that allows you to han
 
 **Global Variables**
 
-Name          | Type          | Description
---------------|---------------|-------------
-[`$config`](#)|`array`|Configuration of the page
-[`$fragments`](#)|[FragmentData[]](/menendezpoo/Fragment/wiki/Fragment)|Fragments of page 
-[`$fragment_theme`](#)|`string`|Name of theme in use
-[`$page`](#)|[Page](/menendezpoo/Fragment/wiki/Page)|The page being rendered
-[`$parent`](#)|[Page](/menendezpoo/Fragment/wiki/Page)|The parent of page being rendered
-[`$settings`](#)|[Page](/menendezpoo/Fragment/wiki/Setting)|Settings of the page
-[`$settings_json`](#)|[Page](/menendezpoo/Fragment/wiki/Setting)|Settings of the page
-[`$template`](#)|`string`|Settings of the page
+Name                         | Type          | Description
+-----------------------------|---------------|-------------
+[`$config`](#)               |`array`        | Configuration of the page
+[`$fragments`](#)            |[FragmentData[]](/menendezpoo/Fragment/wiki/Fragment)|Fragments of page 
+[`$fragment_theme`](#)       |`string`       | Name of theme in use
+[`$page`](#)                 |[Page](/menendezpoo/Fragment/wiki/Page)|The page being rendered
+[`$parent`](#)               |[Page](/menendezpoo/Fragment/wiki/Page)|The parent of page being rendered
+[`$settings`](#)             |`assoc array`  |Settings of the page
+[`$settings_json`](#)        |[Page](/menendezpoo/Fragment/wiki/Setting)|Settings of the page
+[`$template`](#)             |`string`       |Settings of the page
 
 
 
 **Functions**
 
-Name          | Returns       | Description
---------------|---------------|-------------
-[`fragment($key)`](/)|void|Renders the given fragment
-[`head()`](/)|void|Renders tags for <head>
-[`page()`](/)|void|Renders page's body
-[`register_stylesheet($path)`](/)|void|Registers a stylesheet for rendering
-[`register_script($path)`](/)|void|Registers a script file for rendering
-[`register_script_source($script)`](/)|void|Registers JavaScript to be executed
+Name                                  | Returns       | Description
+--------------------------------------|---------------|-------------
+[`fragment($key)`](/)                 | void          | Renders the given fragment
+[`head()`](/)                         | void          | Renders tags for <head>
+[`page()`](/)                         | void          | Renders page's body
+[`register_stylesheet($path)`](/)     | void          | Registers a stylesheet for rendering
+[`register_script($path)`](/)         | void          | Registers a script file for rendering
+[`register_script_source($script)`](/)| void          | Registers JavaScript to be executed
 
 
 #Global variables

@@ -4,14 +4,14 @@ When writing a template you have access to a inherent API that allows you to han
 
 Name                         | Type          | Description
 -----------------------------|---------------|-------------
-[`$config`](#)               |`array`        | Configuration of the page
-[`$fragments`](#)            |`array`        | Fragments of page 
-[`$fragment_theme`](#)       |`string`       | Name of theme in use
-[`$page`](#)                 |[Page](/menendezpoo/Fragment/wiki/Page)|The page being rendered
-[`$parent`](#)               |[Page](/menendezpoo/Fragment/wiki/Page)|The parent of page being rendered
-[`$settings`](#)             |`array`        |Settings of the page
-[`$settings_json`](#)        |[Page](/menendezpoo/Fragment/wiki/Setting)| Settings Configuration
-[`$template`](#)             |`string`       | Template being used for dispatch
+[`$config`](#config)         |`array`        | Configuration of the page
+[`$fragments`](#fragments)   |`array`        | Fragments of page 
+[`$fragment_theme`](#fragment_theme)|`string`       | Name of theme in use
+[`$page`](#page)             |[Page](/menendezpoo/Fragment/wiki/Page)|The page being rendered
+[`$parent`](#parent)         |[Page](/menendezpoo/Fragment/wiki/Page)|The parent of page being rendered
+[`$settings`](#settings)     |`array`        |Settings of the page
+[`$settings_json`](#settings_json)|[Page](/menendezpoo/Fragment/wiki/Setting)| Settings Configuration
+[`$template`](#template)     |`string`       | Template being used for dispatch
 
 
 

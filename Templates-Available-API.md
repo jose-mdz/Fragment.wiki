@@ -148,9 +148,6 @@ foreach($settings_json as $json){
     $value = "(none)";
   }
 
-  // Check if setting present
-  if(isset($settings[$json['key
-  
   // Print setting and value
   echo $json['name'] . ' = ' . $value;
 

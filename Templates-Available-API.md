@@ -50,6 +50,7 @@ You may change page configuration using the "Configuration" tab when the page is
 ##`$fragments`
 Associative Array of [Fragment](/menendezpoo/Fragment/wiki/Fragment) objects with fragments of the page. The array is indexed by the `name` property of the `Fragment`.
 
+**Example 1**. Get a fragment named `product-photos` and print its value.
 ```php
 // Gets the gallery fragment
 $gallery = $fragments['product-photos']['record'];
@@ -61,6 +62,7 @@ echo $gallery->value;
 ## `$fragment_theme`
 This variable has the name of the theme being used to dispatch the page.
 
+**Example 1**. Print theme in use.
 ```html
 <!DOCTYPE html>
 <html>
@@ -73,6 +75,8 @@ This variable has the name of the theme being used to dispatch the page.
 
 ##`$page`
 [Page](/menendezpoo/Fragment/wiki/Page) being rendered.
+
+**Example 1**. Print page title.
 ```html
 <!DOCTYPE html>
 <html>
@@ -85,7 +89,7 @@ This variable has the name of the theme being used to dispatch the page.
 ## `$parent`
 Parent of the [Page](/menendezpoo/Fragment/wiki/Page) being rendered. This variable will be null if page being dispatched is home.
 
-Example:
+**Example 1**. Print title of parent.
 ```html
 <!DOCTYPE html>
 <html>

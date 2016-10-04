@@ -4,7 +4,7 @@ This table stores data about files.
 - Files may have owners
 
 
-# Database
+# Database Table
 
 Field             | Type          | Description
 ------------------|---------------|----------------------------

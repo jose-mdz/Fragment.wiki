@@ -157,6 +157,17 @@ foreach($settings_json as $json){
 ## `$template`
 Contains the name of the template being used to dispatch the page.
 
+**Example 1**. Print the template in use.
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1><?=$page->title?></h1>
+    <p>Template being used: <?=$template?></p>
+  </body>
+</html>
+```
+
 #Functions
 
 ###`fragment($key)`

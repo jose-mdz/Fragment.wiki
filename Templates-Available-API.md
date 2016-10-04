@@ -4,7 +4,7 @@ When writing a template you have access to a inherent API that allows you to han
 
 Name          | Type          | Description
 --------------|---------------|-------------
-[`$page`](/)|[Page](https://github.com/menendezpoo/Fragment/wiki/Page)|The page being rendered
+[`$page`](/)|[Page](/menendezpoo/Fragment/wiki/Page)|The page being rendered
 [`$fragments`](/)|[FragmentData[]](https://github.com/menendezpoo/Fragment/wiki/Fragment)|Fragments of page 
 [`$settings`](/)|[Page](https://github.com/menendezpoo/Fragment/wiki/Setting)|Settings of the page
 [`$config`](/)|array|Configuration of the page

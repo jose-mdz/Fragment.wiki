@@ -10,7 +10,7 @@
 - [xlatte tool installed](https://www.npmjs.com/package/xlatte)
 
 **Ready to compile**
-- Download or clone the project. This is important so you don't have tainted files.
+- Download or clone the project. This is important so you don't have tainted files or directories.
 - Place a file named `connection-cms.json` outside the project's folder.
 - Compile using `xlatte --force --release fragment`.
 - The `fragment` folder inside the `html` folder is your release folder.

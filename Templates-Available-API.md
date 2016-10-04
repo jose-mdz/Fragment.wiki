@@ -4,10 +4,15 @@ When writing a template you have access to a inherent API that allows you to han
 
 Name          | Type          | Description
 --------------|---------------|-------------
-[`$page`](#)|[Page](/menendezpoo/Fragment/wiki/Page)|The page being rendered
+[`$config`](#)|`array`|Configuration of the page
 [`$fragments`](#)|[FragmentData[]](/menendezpoo/Fragment/wiki/Fragment)|Fragments of page 
+[`$fragment_theme`](#)|`string`|Name of theme in use
+[`$page`](#)|[Page](/menendezpoo/Fragment/wiki/Page)|The page being rendered
+[`$parent`](#)|[Page](/menendezpoo/Fragment/wiki/Page)|The parent of page being rendered
 [`$settings`](#)|[Page](/menendezpoo/Fragment/wiki/Setting)|Settings of the page
-[`$config`](#)|array|Configuration of the page
+[`$settings_json`](#)|[Page](/menendezpoo/Fragment/wiki/Setting)|Settings of the page
+[`$template`](#)|`string`|Settings of the page
+
 
 
 **Functions**

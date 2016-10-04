@@ -10,8 +10,8 @@ Name                         | Type          | Description
 [`$page`](#)                 |[Page](/menendezpoo/Fragment/wiki/Page)|The page being rendered
 [`$parent`](#)               |[Page](/menendezpoo/Fragment/wiki/Page)|The parent of page being rendered
 [`$settings`](#)             |`array`        |Settings of the page
-[`$settings_json`](#)        |[Page](/menendezpoo/Fragment/wiki/Setting)|Settings of the page
-[`$template`](#)             |`string`       |Settings of the page
+[`$settings_json`](#)        |[Page](/menendezpoo/Fragment/wiki/Setting)| Settings Configuration
+[`$template`](#)             |`string`       | Template being used for dispatch
 
 
 
@@ -47,18 +47,7 @@ You may change page configuration using the "Configuration" tab when the page is
 </html>
 ```
 
-##`$page`
-`Page` being rendered.
-```html
-<!DOCTYPE html>
-<html>
-  <body>
-    <h1><?=$page->title?></h1>
-  </body>
-</html>
-```
-
-###`$fragments`
+##`$fragments`
 Associative Array of [Fragment](/menendezpoo/Fragment/wiki/Fragment) objects with fragments of the page. The array is indexed by the `name` property of the `Fragment`.
 
 ```php
@@ -69,11 +58,73 @@ $gallery = $fragments['product-photos']['record'];
 echo $gallery->value;
 ```
 
-###`settings`
-Associative Array of `Setting` objects with settings of the page. The array is indexed by the `name` property of the `Setting`
+## `$fragment_theme`
+This variable has the name of the theme being used to dispatch the page.
 
-###`config`
-Associative Array containing the configuration of the page.
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>Theme in Use</h1>
+    <p>This page is rendered using the theme: <?=$fragment_theme?></p>
+  </body>
+</html>
+```
+
+##`$page`
+[Page](/menendezpoo/Fragment/wiki/Page) being rendered.
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1><?=$page->title?></h1>
+  </body>
+</html>
+```
+
+## `$parent`
+Parent of the [Page](/menendezpoo/Fragment/wiki/Page) being rendered. This variable will be null if page being dispatched is home.
+
+Example:
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1><?=$page->title?></h1>
+    <p>My parent is: <?=$parent->title?></p>
+  </body>
+</html>
+```
+
+##`settings`
+Associative Array of `Setting` objects with settings of the page. The array is indexed by the `name` property of the `Setting`.
+
+**Example 1**. Assume this is the configuration of the page.
+```json
+{
+ "settings": [
+  {
+   "key": "device-type",
+   "name": "Device Type",
+   "type": "string" 
+  }
+ ]
+}
+```
+This is the code that could happen in the template:
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1><?=$page->title?></h1>
+    <p>This is an article about: <?=$settings['device-type']->value?></p>
+  </body>
+</html>
+```
+## `$settings_json`
+
+## `$template`
+Contains the name of the template being used to dispatch the page.
 
 #Functions
 

@@ -1,5 +1,7 @@
 This table stores data about files.
 
+# Database
+
 Field             | Type          | Description
 ------------------|---------------|----------------------------
 idfile            | int AUTO      | Internal Id of the file
@@ -17,3 +19,15 @@ description       | varchar(200)  | Description of the file
 key               | varchar(50)   | Key data of the file
 width             | int           | If image, width in pixels
 height            | int           | If image, height in pixels
+
+# PHP Record
+
+S|Method                                       | Returns       | Description
+-|---------------------------------------------|---------------|----------------------------
+S| [generateGUID()](#generateguid)             | string        | Generates a file GUID
+S| [byGuids($guids)](#byguidsguids)            | File[]        | Gets files by specified GUIDs
+S| [byOwners($names, $ids)](#byownersnamesids) | File[]        | Gets files by owners data
+S| [byOwner($name, $id)](#byownernameid)       | File[]        | Gets files by owner data
+S| [byRecords($records)](#byrecordsrecords)    | File[]        | Gets files of specified records
+
+# TypeScript Record

@@ -19,7 +19,7 @@ Name                         | Type          | Description
 
 Name                                  | Returns       | Description
 --------------------------------------|---------------|-------------
-[`fragment($key)`](/)                 | void          | Renders the given fragment
+[`fragment($key)`](#fragmentkey)      | void          | Renders the given fragment
 [`head()`](/)                         | void          | Renders tags for <head>
 [`page()`](/)                         | void          | Renders page's body
 [`register_stylesheet($path)`](/)     | void          | Registers a stylesheet for rendering

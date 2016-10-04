@@ -1,5 +1,6 @@
 - Theme Folder
 - The Dispatch
+- Register Stylesheets and Scripts
 - Templates
   - Example 1: Loading Options
   - Example 2: Loading List

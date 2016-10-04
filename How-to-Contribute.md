@@ -11,7 +11,7 @@ The contents of the `connection-cms.json` should look like the following:
 ```json
 {
   "user": "database_username",
-  "password": "database_password,
+  "password": "database_password",
   "host": "127.0.0.1",
   "database": "database_name"
 }

@@ -5,11 +5,11 @@ When writing a template you have access to a inherent API that allows you to han
 Name                         | Type          | Description
 -----------------------------|---------------|-------------
 [`$config`](#)               |`array`        | Configuration of the page
-[`$fragments`](#)            |[FragmentData[]](/menendezpoo/Fragment/wiki/Fragment)|Fragments of page 
+[`$fragments`](#)            |`array`        | Fragments of page 
 [`$fragment_theme`](#)       |`string`       | Name of theme in use
 [`$page`](#)                 |[Page](/menendezpoo/Fragment/wiki/Page)|The page being rendered
 [`$parent`](#)               |[Page](/menendezpoo/Fragment/wiki/Page)|The parent of page being rendered
-[`$settings`](#)             |`assoc array`  |Settings of the page
+[`$settings`](#)             |`array`        |Settings of the page
 [`$settings_json`](#)        |[Page](/menendezpoo/Fragment/wiki/Setting)|Settings of the page
 [`$template`](#)             |`string`       |Settings of the page
 
@@ -30,7 +30,24 @@ Name                                  | Returns       | Description
 #Global variables
 For convenience, there key data is available through the `$GLOBALS` array of PHP.
 
-###`page`
+## `$config`
+The [configuration of the page](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration) as an associative array. The configuration of a page is a JSON object stored in the `settings` table.
+
+You may change page configuration using the "Configuration" tab when the page is selected in the backend explorer.
+
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>This is the Page Configuration</h1>
+    <pre>
+    <? var_export($config); ?>
+    </pre>
+  </body>
+</html>
+```
+
+##`$page`
 `Page` being rendered.
 ```html
 <!DOCTYPE html>

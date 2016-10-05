@@ -26,6 +26,7 @@ Name                                  | Returns       | Description
 [`register_script($path)`](/)         | void          | Registers a script file for rendering
 [`register_script_source($script)`](/)| void          | Registers JavaScript to be executed
 [`scripts`](#)                        | void          | Renders the scripts of the document
+[`styles`](#)                         | void          | Renders the styles of the document
 
 #Global variables
 For convenience, there key data is available through the `$GLOBALS` array of PHP.

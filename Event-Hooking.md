@@ -7,14 +7,16 @@ after_page_load              | No          | After `$page` object has loaded
 after_render_head            | No          | After `head()` ends printing
 after_scripts_print          | No          | 
 after_settings_print         | No          |
+after_styles_print           | No          | After the styles have been printed
 after_template_include       | No          | After the template is included
 after_theme_choose           | No          | After the theme is selected
 before_head_include          | Yes         |
 before_page_load             | No          | Before `$page` object is loaded
 before_render_head           | No          | Before `head()` starts printing
 before_scripts_print         | No          | 
+before_styles_print          | No          | Before styles will be printed
 before_settings_print        | No          |
-before_template_include      | Yes         | After the template is included
+before_template_include      | Yes         | Before the template is included
 before_theme_choose          | No          | Before the theme is selected
 dispatch_initialized         | No          | Dispatcher has been initialized
 dispatch_finalized           | No          | Dispatcher has been finalized

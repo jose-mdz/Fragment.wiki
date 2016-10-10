@@ -1,3 +1,33 @@
 - Installer
+ - Choose Language
+ - Enter Connection Data
+ - Change Root Password
+ - First Sign In
 - Explorer
+ - Sign In
+ - Recover Password
+ - Explore Root Pages
+ - Explore Pages of Page
+ - Open Editor of Page
+ - Set page online
+ - Set page online when owner doesn't have read permissions
+ - Change URL Key (With collision)
+ - Page configuration settings
+ - Change page template
+ - Change page content sort
+ - Change page Group
+ - Change page Owner
+ - Change page Permissions
+ - Send Page to Trash
+ - Recover page from Trash
+ - Add new user
+ - Change user password
+ - Make user root/SysAdmin
+ - Ban User
+ - Send user to trash
+ - Enable/Disable Backend for User
+- Page Configuration
+
 - Editor
+ - Change Title of Page
+ - Close

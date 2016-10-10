@@ -35,6 +35,7 @@
 - [User](https://github.com/menendezpoo/Fragment/wiki/User)
 
 **Backend Development**
+- [Use Cases](/menendezpoo/Fragment/wiki/Use-Cases)
 - [Creating Fragment Adapters](https://github.com/menendezpoo/Fragment/wiki/Creating-Fragment-Adapters)
 - [Install Wizard](https://github.com/menendezpoo/Fragment/wiki/Install-Wizard)
 

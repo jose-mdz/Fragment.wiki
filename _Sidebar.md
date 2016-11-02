@@ -19,6 +19,7 @@
 - [Magic Files](https://github.com/menendezpoo/Fragment/wiki/Magic-Files)
 - [Event Hooking](https://github.com/menendezpoo/Fragment/wiki/Event-Hooking)
 - Log In Mechanism 
+- [Handling Payments](/menendezpoo/Fragment/wiki/Handling-Payments)
 
 **Plugin Development**
 - [Writing a Plugin](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Plugin)

@@ -100,7 +100,7 @@ Use the `items` property to add nodes to the tree.
 
 **Example**. Add a custom node to the explorer after the "Pages" node:
 ```typescript
-fragent_event_register('backend-explorer-roots-pages-before', (e) => {
+fragment_event_register('backend-explorer-roots-pages-before', (e) => {
     // Add custom node
     e.items.push(new MyOwnExplorerItem());
 });

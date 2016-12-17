@@ -1,4 +1,9 @@
-Fragment plugins allows you to hook to system events.
+Fragment plugins allows you to hook to system events, both on Client and Server.
+
+- [Server Events](#server-events)
+- [Client Events](#client-events)
+
+#Server Events
 
 Event Name                   | Cancellable | Occurs
 -----------------------------|-------------|------------------------------------
@@ -64,3 +69,15 @@ register_event('get_global_configuration_settings', function(){
   );
 });
 ```
+
+#Client Events
+
+##Backend Explorer Root Nodes
+Event Name                              | Occurs
+----------------------------------------|------------------------------------
+backend-explorer-roots-before           | Before roots populate operation
+backend-explorer-roots-pages-before     | Before population of "Pages" node
+backend-explorer-roots-pages-after      | After population of "Pages" node
+backend-explorer-roots-mgmt-before      | Before *management* Nodes
+backend-explorer-roots-mgmt-after       | After *management* Nodes
+backend-explorer-roots-after            | After population operation

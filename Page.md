@@ -38,6 +38,26 @@ In Trash    |1024               | Indicates the page is currently in the trash.
 
 #Page Class
 
+## Static Methods
+Name                        | Return value      | Description
+----------------------------|-------------------|----------------------------------------------------
+`byUrlQ($q:string)`         | Page              | Gets a page by Id or Guid
+`generateGUID()`            | string            | Generates a random GUID
+`rootPages()`               | Page[]            | Gets the root pages of the site
+[`search($options)`](#searchoptions)| PageResult<Page>  | Powerful search of pages
+
+## Methods
+Name                        | Return value      | Description
+----------------------------|-------------------|----------------------------------------------------
+`getAllFragments()`         | array             | Returns an associative array with fragment metadata & records
+`getAllSettings()`          | Setting[]         | Gets the applicable settings (including specified by parent)
+`getConfiguration()`        | string            | Gets the configuration of the page as a string
+`getConfigurationArr()`     | array             | Gets the configuration of the page as an assoc. array
+`getFragments()`            | Fragment[]        | Gets the fragments of the page
+`getPages($page = 1)`       | PageResult<Page>  | Gets the child pages of the page
+`getParent()`               | Page              | Gets the parent page 
+
+
 ##`search($options)`
 Searches for pages of public access.
 

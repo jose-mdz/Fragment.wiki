@@ -20,8 +20,10 @@ Name                         | Type          | Description
 Name                                  | Returns       | Description
 --------------------------------------|---------------|-------------
 [`fragment($key)`](#fragmentkey)      | void          | Renders the given fragment
+[`fragments`](/)                      | void          | Renders all the fragments of the page
 [`head()`](/)                         | void          | Renders tags for <head>
-[`page()`](/)                         | void          | Renders page's body
+[`heading()`](/)                      | void          | Renders the heading title `<h1>`
+[`page()`](/)                         | void          | Renders the page (`heading`, `fragments`, `scripts`)
 [`register_stylesheet($path)`](/)     | void          | Registers a stylesheet for rendering
 [`register_script($path)`](/)         | void          | Registers a script file for rendering
 [`register_script_source($script)`](/)| void          | Registers JavaScript to be executed

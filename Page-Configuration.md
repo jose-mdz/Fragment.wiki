@@ -118,8 +118,8 @@ The following configuration is for the articles section of a website that writes
         "key": "illustration",
         "name": "Illustration",
         "type": "image",
-        "width": 1000,
-        "height": 400      
+        "image-width": 1000,
+        "image-height": 400      
       },
       {
         "key": "body",

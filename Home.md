@@ -15,4 +15,4 @@ Websites have many faces. Fragment should punch in the face flexibility from a s
 We know this ambition is considerable, but we love it.
 
 # Get Started
-Get started with our 3 minute install guide.
+Get started with our [3 Minute Install](/menendezpoo/Fragment/wiki/3-Minute-Install)

@@ -1,5 +1,5 @@
 **Getting Started**
-- [3 Minute Install](https://github.com/menendezpoo/Fragment/wiki/3-Minute-Install)
+- [3 Minute Install](/menendezpoo/Fragment/wiki/3-Minute-Install)
 - [Prequisites](https://github.com/menendezpoo/Fragment/wiki/Prequisites)
 - [Installing Fragment](https://github.com/menendezpoo/Fragment/wiki/Installing-Fragment)
 - [Installing Themes](https://github.com/menendezpoo/Fragment/wiki/Installing-Themes)

@@ -30,7 +30,7 @@ Name                                  | Returns       | Description
 [`scripts`](#)                        | void          | Renders the scripts of the document
 [`styles`](#)                         | void          | Renders the styles of the document
 
-#Global variables
+# Global variables
 For convenience, there key data is available through the `$GLOBALS` array of PHP.
 
 ## `$config`
@@ -50,7 +50,7 @@ You may change page configuration using the "Configuration" tab when the page is
 </html>
 ```
 
-##`$fragments`
+## `$fragments`
 Associative Array of [Fragment](/menendezpoo/Fragment/wiki/Fragment) objects with fragments of the page. The array is indexed by the `name` property of the `Fragment`.
 
 **Example 1**. Get a fragment named `product-photos` and print its value.
@@ -76,7 +76,7 @@ This variable has the name of the theme being used to dispatch the page.
 </html>
 ```
 
-##`$page`
+## `$page`
 [Page](/menendezpoo/Fragment/wiki/Page) being rendered.
 
 **Example 1**. Print page title.
@@ -103,7 +103,7 @@ Parent of the [Page](/menendezpoo/Fragment/wiki/Page) being rendered. This varia
 </html>
 ```
 
-##`$settings`
+## `$settings`
 Associative Array of `Setting` objects with settings of the page. The array is indexed by the `name` property of the `Setting`.
 
 **Example 1**. Assume this is the configuration of the page.
@@ -171,9 +171,9 @@ Contains the name of the template being used to dispatch the page.
 </html>
 ```
 
-#Functions
+# Functions
 
-###`fragment($key)`
+### `fragment($key)`
 Prints the fragment of the specified key (if present on `$fragments` array). 
 - Fragments are printed as a `<div>`, unless the tag specified in the page configuration says otherwise.
 - The class `fragment` along with the fragment's `key` is attached as a class of the element.

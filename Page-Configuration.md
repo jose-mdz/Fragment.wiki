@@ -7,10 +7,10 @@ The page configuration determines its behavior and its children. It is specified
 - [Children](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#children)
 - [Example](https://github.com/menendezpoo/Fragment/wiki/Page-Configuration#example)
 
-###JSON Format
+### JSON Format
 The configuration of the page is stored in JSON format. Notice that this format requires that the format complies with the [JSON standard](http://www.json.org/), which often confuses programmers who omit some required characters.
 
-#Configuration Specification
+# Configuration Specification
 The configuration of pages is given in JSON format.
 
 |Value|Type|Default Value|Description|
@@ -19,7 +19,7 @@ The configuration of pages is given in JSON format.
 |children|`Children`|(Default children)|Specification for children of page|
 |settings|`Settings`|(empty)|Settings for the page (Additional to specified by parent)|
 
-#Fragments
+# Fragments
 Fragments are units of HTML that composes different parts of a page.
 
 **Note**: Fragments should be expressed as an array. When expressed as an object, because in JavaScript objects are unsorted dictionaries, you may have unpredictable order of fragments in the page editor.
@@ -37,7 +37,7 @@ By default, when no `fragments` property is specified, a single `html` fragment 
   }
 ]
 ```
-#Settings
+# Settings
 Settings are values asked to the author of the page. 
 
 This is useful for customizing the pages with values that are specific to the application of the page. You may define as many settings for the page as you want. 
@@ -50,7 +50,7 @@ This is useful for customizing the pages with values that are specific to the ap
 |required|`boolean`|`false`|Tells if the setting is required
 
 
-#Children
+# Children
 Children refers to the pages that belong to the page. Websites have a tree-like structure, where the name child is applied to the nodes that follow a particular node.
 
 |Value|Type|Default Value|Description|
@@ -60,7 +60,7 @@ Children refers to the pages that belong to the page. Websites have a tree-like 
 |fragments|`Fragments`|`true`|Default fragments for children|
 |permissions|`Permissions`|`inherit`|Default permissions for the children
 
-###Default Children
+### Default Children
 ```json
 "children": {
   "mayHaveChildren": true
@@ -78,7 +78,7 @@ Example of `permissions` property:
 }
 ```
 
-#Example
+# Example
 The following configuration is for the articles section of a website that writes reviews about technology gadgets. 
 
 ```json

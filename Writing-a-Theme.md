@@ -43,10 +43,10 @@ Of course, the not-very-exciting output would be something like this:
 **⚠️ Collision on `<head>` tags**
 <br>We **strongly** suggest to review the `head()` specification to avoid tag collision or misuse.
 
-#Templates
+# Templates
 Templates are PHP documents that are used to render a specific page. You may have as many templates as you want in your theme, and the name of the template must match the one in the `page` record on the database.
 
-#Dispatch
+# Dispatch
 The Dispatch is the process of printing out HTML to form a page. This process is called automatically every time a web page is requested. 
 
 The `.htaccess` of the default Fragment installation declares that **every resource that is not physically present** will be sent to *the dispatch*.

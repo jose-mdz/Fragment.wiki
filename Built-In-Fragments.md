@@ -3,7 +3,7 @@
 - [Image Fragment](#image-fragment)
 - [Image Gallery Fragment](#image-gallery-fragment)
 
-##Default Attributes
+## Default Attributes
 The following attributes apply for any kind of fragment:
 
 |Value|Type|Default Value|Description|
@@ -14,12 +14,12 @@ The following attributes apply for any kind of fragment:
 |tag|`string`|`div`|Tag to use to render tag|
 |custom|`object`|`{}`|Safe zone to include your own settings|
 
-##HTML Fragment
+## HTML Fragment
 Admits any HTML content
 
 **Type**: `html`
 
-##Image Fragment
+## Image Fragment
 One Image. No matter what size or resolution the image has, the fragment will contain a resized/trimmed image matching the specified
 
 **Type**: `image`
@@ -30,7 +30,7 @@ One Image. No matter what size or resolution the image has, the fragment will co
 |image-width|`number`|`800`|Width of presentable image|
 |image-height|`number`|`600`|Height of presentable image|
 
-##Image Gallery Fragment
+## Image Gallery Fragment
 A list of images, with additional data of its presentable image. 
 
 When you add an image to the gallery, the original image is presented, though, a **thumbnail** and a **presentable** versions of the image are created.

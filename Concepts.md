@@ -22,6 +22,7 @@ Order |Process Executed                      | Event Raised
 13.1  | (If error)                           | `before_dispatch_error`
 13.2  | Include `_error.php` if present      | `before_dispatch_error`
 13.3  | (If error)                           | `after_dispatch_error`
+13.4  | (Jumps to `dispatch_finalized`)      | 
 14    | Load `$GLOBALS[parent]`| 
 15    | Load `$GLOBALS[fragments]`| 
 16    | Load `$GLOBALS[settings]` (With page settings)| 

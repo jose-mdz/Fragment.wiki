@@ -27,6 +27,7 @@ Name                                  | Returns       | Description
 [`register_stylesheet($path)`](/)     | void          | Registers a stylesheet for rendering
 [`register_script($path)`](/)         | void          | Registers a script file for rendering
 [`register_script_source($script)`](/)| void          | Registers JavaScript to be executed
+[`register_module($name)`](/)         | void          | Registers a [Latte](/menendezpoo/Latte) module on the page
 [`scripts`](#)                        | void          | Renders the scripts of the document
 [`styles`](#)                         | void          | Renders the styles of the document
 

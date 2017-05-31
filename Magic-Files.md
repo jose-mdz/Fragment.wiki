@@ -4,8 +4,8 @@ File Name                     | Use
 ------------------------------|---------------------------------------------------
 [_include.php](#_includephp)  | Automatically included everywhere
 [_error.php](#_errorphp)      | Used instead of template when HTTP error occurred
-[_head.php](#_headphp)        | Automatically included before dispatching a page
-[_foot.php](#_footphp)        | Automatically included after dispatching a page
+[_head.php](#_headphp--_footphp)        | Automatically included before dispatching a page
+[_foot.php](#_headphp--_footphp)        | Automatically included after dispatching a page
 
 # _include.php
 This file is useful for making global includes or calls, like `register_stylesheet` or `register_module`

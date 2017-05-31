@@ -2,7 +2,7 @@ This table stores pages of the system.
 
 Pages are composed of fragments.
 
-#Table Structure
+# Table Structure
 
 Column Name | Type              | Description
 ------------|-------------------|------------
@@ -36,7 +36,7 @@ Is Home Page|1                  | Indicates the page is the start page or homepa
 In Trash    |1024               | Indicates the page is currently in the trash.
 
 
-#Page Class
+# Page Class
 
 ## Static Methods
 Name                        | Return value      | Description
@@ -58,7 +58,7 @@ Name                        | Return value        | Description
 `getParent()`               | `Page`              | Gets the parent page 
 
 
-##`search($options)`
+## `search($options)`
 Searches for pages of public access.
 
 This is one of the most powerful tools around in Fragment. Use this method to retrieve pages with different criteria. This method will use the best tools around and use as less resources as possible to bring good results.

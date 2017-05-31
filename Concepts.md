@@ -29,13 +29,13 @@ Order |Process Executed                      | Event Raised
 17    | Load `$GLOBALS[settings_json]`| 
 18    | Load `$GLOBALS[config]`| 
 19    | Load `$GLOBALS[template]`| 
-20    |                                      | `before_head_include` (Cancellable)
+20    | (Cancellable)                                     | `before_head_include` 
 21    | Include `_head.php` if existent| 
 22    |                                      | `after_head_include` 
-23    |                                      | `before_template_include` (Cancellable)
+23    | (Cancellable)                                     | `before_template_include`
 24    | Include theme template| 
 25    |                                      | `after_template_include` 
-26    |                                      | `before_foot_include` (Cancellable)
+26    | (Cancellable)                                     | `before_foot_include`
 27    | Include `_foot.php` if existent| 
 28    |                                      | `after_foot_include`
 29    |                                      | `dispatch_finalized`

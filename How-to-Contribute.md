@@ -1,12 +1,12 @@
 - [Make a Fork](#make-a-fork)
 - [Making a Release](#making-a-release)
 
-#Make a Fork
+# Make a Fork
 We will be reviewing all [pull requests](https://help.github.com/articles/about-pull-requests/) and issues on the project. 
 
 Feel free to contact us in http://facebook.com/FragmentCMS
 
-#Making a Release
+# Making a Release
 
 **Prequisites**
 - [MySQL](http://mysql.org/downloads)

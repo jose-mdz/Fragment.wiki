@@ -10,7 +10,8 @@ File Name                     | Use
 # _include.php
 This file will be included in every call made to the server. Its included in the very initialization process of fragment, right after including the `fragment` [Latte](/menendezpoo/Latte) module.
 
-**⚠️ Warning: Do not echo any content on `_include.php`**
+**⚠️ Warning: Do not echo any content on `_include.php`**. 
+Since it's include in the initialization process of the hole application this will lead to errors all over the backend.
 
 
 # _error.php

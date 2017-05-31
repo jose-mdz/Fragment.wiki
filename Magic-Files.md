@@ -10,6 +10,9 @@ File Name                     | Use
 # _include.php
 This file is useful for making global includes or calls, like `register_stylesheet` or `register_module`
 
+**⚠️ Warning: Do not echo any content on `_include.php`**
+
+
 # _error.php
 Currently, this file is included to the output whenever an HTTP 404 error occurs.
 
@@ -21,5 +24,8 @@ Variable Name      |  Type    |  Description
 `error-code`       |`number`  | Code of error
 `error-description`|`string`  | Description of error
 
-# _head.php
-Used on the Main Dispatch
+# _head.php & _foot.php
+Used on the [Main Dispatch](/menendezpoo/Fragment/wiki/Concepts#main-dispatch) to be included on every dispatch process. Practical to make includes like `register_stylesheet` or `register_script`
+
+**⚠️ We strongly suggest not to echo any content on `_head.php` or `_foot.php`**
+While this may not throw an error, it's considered a bad practice.

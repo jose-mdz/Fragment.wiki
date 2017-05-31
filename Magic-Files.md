@@ -54,3 +54,18 @@ Variable Name      |  Type    |  Description
 `error-type`       |`string`  | Types of error: `html`
 `error-code`       |`number`  | Code of error
 `error-description`|`string`  | Description of error
+
+
+**Example 3**: `_error.php`
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <?php head(); ?>
+</head>
+<body>
+    <h1><?=$GLOBALS['error-code']?></h1>
+    <p><?=$GLOBALS['error-description']?></p>
+</body>
+</html>
+```

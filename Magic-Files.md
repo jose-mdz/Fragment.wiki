@@ -8,7 +8,7 @@ File Name                     | Use
 [_foot.php](#_headphp--_footphp)        | Automatically included after dispatching a page
 
 # _include.php
-This file is useful for making global includes or calls, like `register_stylesheet` or `register_module`
+This file will be included in every call made to the server. Its included in the very initialization process of fragment, right after including the `fragment` [Latte](/menendezpoo/Latte) module.
 
 **⚠️ Warning: Do not echo any content on `_include.php`**
 
@@ -27,5 +27,5 @@ Variable Name      |  Type    |  Description
 # _head.php & _foot.php
 Used on the [Main Dispatch](/menendezpoo/Fragment/wiki/Concepts#main-dispatch) to be included on every dispatch process. Practical to make includes like `register_stylesheet` or `register_script`
 
-**⚠️ We strongly suggest not to echo any content on `_head.php` or `_foot.php`**
+#### ⚠️ We strongly suggest not to echo any content on `_head.php` or `_foot.php`
 While this may not throw an error, it's considered a bad practice.

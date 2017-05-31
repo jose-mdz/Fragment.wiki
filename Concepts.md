@@ -19,6 +19,9 @@ Order |Process Executed                      | Event Raised
 11    | Load [Page](/menendezpoo/Fragment/wiki/Page) record|
 12    |                                      | `after_page_load`
 13    | If no page was loaded, or its offline (and you can't view it) Dispatch Error| 
+      | (If error)                           | `before_dispatch_error`
+      | Include `_error.php` if present      | `before_dispatch_error`
+      | (If error)                           | `after_dispatch_error`
 14    | Load `$GLOBALS[parent]`| 
 15    | Load `$GLOBALS[fragments]`| 
 16    | Load `$GLOBALS[settings]` (With page settings)| 

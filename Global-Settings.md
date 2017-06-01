@@ -13,9 +13,10 @@ This settings are stored in the `Setting` table under the ownership:
 |inline-css|`boolean`|`false`|Inlines and minimizes CSS
 
 
-###`title`
+### `title`
 Used for page titles, in `sprintf` format, e.g.
 
 - `"%s - The best source of information"`
 - `"%s:  Gadgets, Phones and More"`
 
+**Note**: `%s` Would be the Title of the Page.

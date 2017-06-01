@@ -1,4 +1,4 @@
-#Basic Tasks of a `FragmentAdapter`
+# Basic Tasks of a `FragmentAdapter`
 
 1. Override `onCreateEditorItem`
 2. Assigning the value of the `fragment` to the `editorItem`.
@@ -33,7 +33,7 @@ class MyFragmentAdapter{
 }
 ```
 
-#Registering a FragmentAdapter
+# Registering a FragmentAdapter
 FragmentAdapters will not be registered unless they are registered previously to showing the PageEditor.
 
 ```typescript
@@ -42,7 +42,7 @@ FragmentAdapters will not be registered unless they are registered previously to
 FragmentAdapterManager.register('html', 'MyFragmentAdapter');
 ```
 
-#Providing Items for Ribbon
+# Providing Items for Ribbon
 Ribbon shows tools for the adapter when the adapter's `editorFocus` event is triggered. In order to provide items for the ribbon, the adapter must inform when the focus is received, because is not automatically handled by the `FragmentAdapter` base class.
 
 ```typescript

@@ -14,18 +14,16 @@ value             | longtext      | Fragment HTML code
 
 # PHP Record
 
-   | Method                                      | Returns       | Description
+Flg| Method                                      | Returns       | Description
 ---|---------------------------------------------|---------------|----------------------------
 S  | [elementAttributes($html)](#elementAttributeshtml)| array   | Gets attributes of specified tag
 S  | [findTagIn($tag, $haystack)](#findtagintaghaystack)| array  | Finds tag in html code
 S  | [findTagsIn($tag, $haystack)](#findtagsintaghaystack)| array| Finds tags in html code
-   | [getTagsByName($name)](#gettagsbynamename) | array          | Finds the tags in the fragment
-   | [getImages()](#getimages)                  | array          | Finds the <img> tags in fragment
-   | [getImagesSrc()](#getimagessrc)            | array          | Finds the src attribute of fragment images
-   | [getFirstImage()](#getfirstimage)          | array          | Gets the first image of fragment
-   | [getFirstImageSrc()](#getfirstimagesrc)    | array          | Gets the src of first image
-
-
+.  | [getTagsByName($name)](#gettagsbynamename) | array          | Finds the tags in the fragment
+.  | [getImages()](#getimages)                  | array          | Finds the <img> tags in fragment
+.  | [getImagesSrc()](#getimagessrc)            | array          | Finds the src attribute of fragment images
+.  | [getFirstImage()](#getfirstimage)          | array          | Gets the first image of fragment
+.  | [getFirstImageSrc()](#getfirstimagesrc)    | array          | Gets the src of first image
 
 # TypeScript Record
 

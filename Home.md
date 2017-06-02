@@ -3,7 +3,7 @@
 
 Fragment is built using the following principles:
 
-## True Value. 
+## True Value
 Why bring another CMS to the world if it won't make a difference?. We believe we can improve Web Development. One line of code at a time.
 
 ## Efficiency / Quality

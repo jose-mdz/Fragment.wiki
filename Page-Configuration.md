@@ -59,6 +59,7 @@ Children refers to the pages that belong to the page. Websites have a tree-like 
 |template|`string`|(Inherits)|Name of the template to use|
 |fragments|`Fragments`|`true`|Default fragments for children|
 |permissions|`Permissions`|`inherit`|Default permissions for the children
+|settings|`Settings`|(empty)|Settings for the children pages
 
 ### Default Children
 ```json

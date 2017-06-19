@@ -183,22 +183,39 @@ To improve readability, you may pass filters as both *associative arrays* or *in
     )
   ));
 ```
-
-**Filters Example 5**. Get pages where the value of the `gadget` setting is equals to either `smartphone` or `smartwatch`
+**Filters Example 5**. Several filters concatenates with an `OR` behavior
 ```php
 <?php
-  // Search pages about smartphones or smartwatches
+  // Get pages about smartphones and pages about smartwatches
+  $result = Page::search(array(
+    'filters' => array(
+       array('gadget', 'smartphone')
+       array('gadget', 'smartwatch')
+    )
+  ));
+```
+
+**Filters Example 6**. You can use the `group` special filter for creating an `AND` behavior
+```php
+<?php
+  // Get pages about smartphones of brand apple
   $result = Page::search(array(
     'filters' => array(
        array(
          'group' => array(
-           array('gadget', 'smartphone'),
-           array('gadget', 'smartwatch')
-         ) // End Group
-       ) // End Filter
-    ) // End Filters
+           array('gadget', 'smartphone')
+         )
+       ),
+       array(
+         'group' => array(
+           array('brand', 'apple')
+         )
+       ),
+    )
   ));
 ```
+
+
 
 **About SortBy**
 

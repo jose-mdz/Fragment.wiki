@@ -3,7 +3,7 @@ Fragment plugins allows you to hook to system events, both on Client and Server.
 - [Server Events](#server-events)
 - [Client Events](#client-events)
 
-#Server Events
+# Server Events
 
 Event Name                   | Cancellable | Occurs
 -----------------------------|-------------|------------------------------------
@@ -28,7 +28,7 @@ dispatch_finalized           | No          | Dispatcher has been finalized
 get_global_configuration_settings|No       | Gets additional global configuration settings
 
 
-#Cancellable Events
+# Cancellable Events
 This means that the event may cancel the action it represents. To cancel the event, the result of the event must be **`false`**.
 
 For example, the `before_template_include` cancels the including of the template.
@@ -39,15 +39,15 @@ For example, the `before_template_include` cancels the including of the template
    });
 ```
 
-##before_template_include
+## before_template_include
 You can alter the name of the template being used, by changing the value of the `$GLOBALS['template']` variable.
 
 **Cancel behavior:** Cancels the include of the template. [Dispatch](https://github.com/menendezpoo/Fragment/wiki/Templates-Available-API#the-dispatch) will print no output by itself.
 
-##before_theme_choose
+## before_theme_choose
 You can use this event to alter the way Fragment chooses a theme. You just have to alter the `$GLOBALS['fragment-theme']` variable.
 
-##get_global_configuration_settings
+## get_global_configuration_settings
 Use this method to append additional configuration settings requests globally.
 
 **Return**: `IGlobalConfigurationSettings`
@@ -70,13 +70,13 @@ register_event('get_global_configuration_settings', function(){
 });
 ```
 
-#Client Events
+# Client Events
 Client events are powered by the definition of the following methods:
 
 - `latte.fragment_event_register` Registers an event.
 - `latte.fragment_event_raise` Raises an event.
 
-##Backend Explorer Root Nodes
+## Backend Explorer Root Nodes
 This events occur when populating the backend's explorer. Use this events to add custom nodes to the tree.
 
 Event Name                              | Occurs

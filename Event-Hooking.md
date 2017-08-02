@@ -15,7 +15,7 @@ after_settings_print         | No          |
 after_styles_print           | No          | After the styles have been printed
 after_template_include       | No          | After the template is included
 after_theme_choose           | No          | After the theme is selected
-backend_render               | No          | Called when rendering the backend Document
+backend_render               | No          | Rendering the backend Document
 before_head_include          | Yes         |
 before_page_load             | No          | Before `$page` object is loaded
 before_render_head           | No          | Before `head()` starts printing

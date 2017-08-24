@@ -10,6 +10,9 @@ We will break this down to the following steps:
 - [Adding JavaScript to Backend](#adding-javascript-to-the-backend)
 - [Creating the database table](#creating-the-database-table)
 - [Defining the DataRecord](#defining-the-datarecord)
+- Client side DataRecord
+- Defining the ExplorerItem
+- Defining the ExplorerItemDataRecord
 
 # Defining the plugin files
 This plugin will use two files: 

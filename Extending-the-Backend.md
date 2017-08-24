@@ -78,11 +78,11 @@ The DataRecord is the class that will support the server side data functionality
 
   class _Book extends DataRecord {
 
-    //Columns of the table
+    //MANDATORY. Columns of the table
     public $idbook, $name;
 
     /**
-     * Gets the names of the table for SQL
+     * MANDATORY. Gets the names of the table for SQL
      * @return array()
      */
     public static function all($t = "_book"){ return array(
@@ -91,25 +91,25 @@ The DataRecord is the class that will support the server side data functionality
     ); }
 
     /**
-     * Gets the name of the table
+     * MANDATORY. Gets the name of the table
      * @return string
      */
     public static function gettable(){ return "_book"; }
 
     /**
-     * Gets the name of the key who is auto_increment
+     * MANDATORY. Gets the name of the key who is auto_increment
      * @return array()
      */
     public function getAutoKey(){ return array( "idbook" => $this->idbook ); }
 
     /**
-     * Gets the names of the keys who are not auto_increment
+     * MANDATORY. Gets the names of the keys who are not auto_increment
      * @return array()
      */
     public function getKeys(){ return array(  ); }
 
     /**
-     * Gets the names of all the fields in the table
+     * MANDATORY. Gets the names of all the fields in the table
      * @return array()
      */
     public function getFields(){ return array(
@@ -119,13 +119,14 @@ The DataRecord is the class that will support the server side data functionality
     public function getModule(){ return 'fragment'; }
 
     /**
-     * Gets a value indicating if the record is currently inserted
+     * MANDATORY. Gets a value indicating if the record is currently inserted
      * @return boolean
      */
     public function isInserted(){ return isset($this->idbook); }
 
 
     /**
+     * Gets the full catalog of books
      * @remote
      * @return _Book[]
      */

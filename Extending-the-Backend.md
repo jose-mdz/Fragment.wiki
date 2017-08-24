@@ -9,7 +9,7 @@ We will break this down to the following steps:
 - [Defining the plugin files](#defining-the-plugin-files)
 - [Adding JavaScript to Backend](#adding-javascript-to-the-backend)
 - [Creating the database table](#creating-the-database-table)
-- Defining the DataRecord
+- [Defining the DataRecord](#defining-the-datarecord)
 
 # Defining the plugin files
 This plugin will use two files: 
@@ -49,13 +49,59 @@ The backend output can be altered by using the `backend_render` hook:
 This simple plugin will add a `<script>` tag to the page of the backend. You can use any code you want to intervene the functionality of the backend.
 
 # Creating the Database Table
-In order to avoid interference with fragment tables, it is a established *best practice* to prepend an underscore `_` to the table name.
+In order to avoid interference with fragment tables, it is an established *best practice* to prepend an underscore `_` to the table name.
 
 Since we are managing books, we will create a very simple table named `_book`
 
-Column Name | Type | Extra
-------------+------+------
-idbook      |int   |auto_increment
-name        |varchar(50)| 
+Column Name | Type       | Extra
+------------|------------|---------------
+idbook      |int         |auto_increment
+name        |varchar(50) | -
 
-sddsdfsfd
+Because of Latte ways of doing things, it is important to define the `idbook` field as *auto_increment*.
+
+# Defining the DataRecord
+
+The DataRecord is the class that will support the server side data functionality of the entity.
+
+```php
+<?php
+
+  /**
+   * File: /fragment/plugins/my-plugin/_Book.php
+   *
+   * _Book Entity
+   */
+
+  class _Book extends DataRecord {
+
+    //region DataRecord Inherited
+    public $idbook, $name;
+    public static function all($t = "_form_user"){ return array(
+        "$t.idbook AS '$t.idbook'",
+        "$t.name AS '$t.name'"
+    ); }
+    public static function gettable(){ return "_book"; }
+    public function getAutoKey(){ return array( "idformuser" => $this->idbook ); }
+    public function getKeys(){ return array(  ); }
+    public function getFields(){ return array(
+        'idbook' => $this->idbook,
+        'name' => $this->name
+    ); }
+    public function getModule(){ return 'fragment'; }
+    public function isInserted(){ return isset($this->idbook); }
+    //endregion
+
+    /**
+     * @remote
+     * @return _Book[]
+     */
+    public static function catalog(){
+        return DL::arrayOf('_Book', "
+            SELECT #COLUMNS
+            FROM _book
+        ");
+    }
+}
+
+```

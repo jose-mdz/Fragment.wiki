@@ -1,5 +1,14 @@
 Extending the backend may be a non-trivial task, specially if you are not familiar with the [Latte](/menendezpoo/Latte) technology.
 
+A simple JavaScript intervention to the Backend is an easy task, extending core functionality usually involves more complex tasks, like defining new entities to be stored in database and managed in the backend.
+
+We will break this down to the following steps:
+
+- Creating the plugin files
+- (Adding JavaScript to Backend)[#adding-javascript-to-backend]
+- Creating database table
+- Defining the DataRecord
+
 The backend can be extending by using the `backend_render` hook:
 
 # Adding JavaScript to Backend

@@ -1,6 +1,8 @@
 Extending the backend may be a non-trivial task, specially if you are not familiar with the [Latte](/menendezpoo/Latte) technology.
 
-A simple JavaScript intervention to the Backend is an easy task, extending core functionality usually involves more complex tasks, like defining new entities to be stored in database and managed in the backend.
+A simple JavaScript intervention to the Backend is an easy task, but extending core functionality usually involves more complex tasks, like defining new entities to be stored in database and managed in the backend.
+
+For this tutorial we will extend the functionality of the backend by adding a "Book" entity, in order to manage, well, books.
 
 We will break this down to the following steps:
 

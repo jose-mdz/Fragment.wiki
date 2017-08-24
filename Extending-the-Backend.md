@@ -5,7 +5,7 @@ A simple JavaScript intervention to the Backend is an easy task, extending core 
 We will break this down to the following steps:
 
 - Creating the plugin files
-- (Adding JavaScript to Backend)[#adding-javascript-to-backend]
+- [Adding JavaScript to Backend](#adding-javascript-to-backend)
 - Creating database table
 - Defining the DataRecord
 

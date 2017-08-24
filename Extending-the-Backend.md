@@ -6,9 +6,9 @@ For this tutorial we will extend the functionality of the backend by adding a "B
 
 We will break this down to the following steps:
 
-- Defining the plugin files
+- [Defining the plugin files](#defining-the-plugin-files)
 - [Adding JavaScript to Backend](#adding-javascript-to-the-backend)
-- Creating database table
+- [Creating the database table](#creating-the-database-table)
 - Defining the DataRecord
 
 # Defining the plugin files
@@ -47,3 +47,15 @@ The backend output can be altered by using the `backend_render` hook:
 ```
 
 This simple plugin will add a `<script>` tag to the page of the backend. You can use any code you want to intervene the functionality of the backend.
+
+# Creating the Database Table
+In order to avoid interference with fragment tables, it is a established *best practice* to prepend an underscore `_` to the table name.
+
+Since we are managing books, we will create a very simple table named `_book`
+
+Column Name | Type | Extra
+------------+------+------
+idbook      |int   |auto_increment
+name        |varchar(50)| 
+
+sddsdfsfd

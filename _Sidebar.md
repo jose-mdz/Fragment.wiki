@@ -22,7 +22,8 @@
 - [Handling Payments](/menendezpoo/Fragment/wiki/Handling-Payments)
 
 **Plugin Development**
-- [Writing a Plugin](https://github.com/menendezpoo/Fragment/wiki/Writing-a-Plugin)
+- [Writing a Plugin](/menendezpoo/Fragment/wiki/Writing-a-Plugin)
+- [Extending Backend](/menendezpoo/Fragment/wiki/Extending-Backend)
 
 **Reference**
 - [Concepts](https://github.com/menendezpoo/Fragment/wiki/Concepts)

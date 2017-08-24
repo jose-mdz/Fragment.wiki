@@ -42,9 +42,11 @@ The backend output can be altered by using the `backend_render` hook:
   event_register('backend_render', 'do_extend');
 
   function do_extend(){
-    echo "<script>" . PHP_EOL;
-    echo "alert('This is an extension of the backend!')" . PHP_EOL;
-    echo "</script>" . PHP_EOL;
+    ?>
+    window.addEventListener('load', function(){
+      alert("Page loaded")!
+    });
+    <?php
   }
 
 ```
@@ -124,7 +126,6 @@ The DataRecord is the class that will support the server side data functionality
      */
     public function isInserted(){ return isset($this->idbook); }
 
-
     /**
      * Gets the full catalog of books
      * @remote
@@ -137,5 +138,7 @@ The DataRecord is the class that will support the server side data functionality
         ");
     }
 }
-
 ```
+⚠️ **Important**. Take note that the elements marked `MANDATORY` are required by the internal Latte engine. They must match with the fields of your **actual database table**.
+
+

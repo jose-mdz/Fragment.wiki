@@ -4,14 +4,27 @@ A simple JavaScript intervention to the Backend is an easy task, extending core 
 
 We will break this down to the following steps:
 
-- Creating the plugin files
-- [Adding JavaScript to Backend](#adding-javascript-to-backend)
+- Defining the plugin files
+- [Adding JavaScript to Backend](#adding-javascript-to-the-backend)
 - Creating database table
 - Defining the DataRecord
 
-The backend can be extending by using the `backend_render` hook:
+# Defining the plugin files
+This plugin will use two files: 
 
-# Adding JavaScript to Backend
+```
++--fragment
+  |
+  +--plugins
+     |
+     +--my-plugin
+        |
+        +--my-plugin.php
+        +--_Book.php
+```
+
+# Adding JavaScript to the Backend
+The backend output can be altered by using the `backend_render` hook:
 ```php
 <?php
 

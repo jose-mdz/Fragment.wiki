@@ -15,14 +15,14 @@ We will break this down to the following steps:
 This plugin will use two files: 
 
 ```
-+--fragment
++--📁 fragment
   |
-  +--plugins
+  +--📁 plugins
      |
-     +--my-plugin
+     +--📁 my-plugin
         |
-        +--my-plugin.php
-        +--_Book.php
+        +--📄 my-plugin.php
+        +--📄 _Book.php
 ```
 
 # Adding JavaScript to the Backend

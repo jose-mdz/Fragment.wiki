@@ -2,7 +2,7 @@ Extending the backend may be a non-trivial task, specially if you are not famili
 
 The backend can be extending by using the `backend_render` hook:
 
-#Adding JavaScript to Backend
+# Adding JavaScript to Backend
 ```php
 <?php
 

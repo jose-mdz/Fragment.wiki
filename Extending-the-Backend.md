@@ -80,7 +80,7 @@ The DataRecord is the class that will support the server side data functionality
 
     //region DataRecord Inherited
     public $idbook, $name;
-    public static function all($t = "_form_user"){ return array(
+    public static function all($t = "_book"){ return array(
         "$t.idbook AS '$t.idbook'",
         "$t.name AS '$t.name'"
     ); }

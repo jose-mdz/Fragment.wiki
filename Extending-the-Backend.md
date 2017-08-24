@@ -11,9 +11,11 @@ We will break this down to the following steps:
 - [Creating the database table](#creating-the-database-table)
 - [Defining the DataRecord](#defining-the-datarecord)
 - [Client side DataRecord](#client-side-datarecord)
-- [Defining the Explorer Folder](#defining-the-explorer-folder)
 - [Defining the Explorer Items](#defining-the-explorer-items)
+- [Defining the Explorer Folder](#defining-the-explorer-folder)
 - [Handling Explorer Initialization](#handling-explorer-initialization)
+- [All together](#all-togegher)
+- [Give it a try](#give-it-a-try)
 
 # Defining the plugin files
 This plugin will use two files: 
@@ -195,6 +197,33 @@ latte._Book = _Book;
 ```
 ⚠️ **Important**. Take note that the elements marked `MANDATORY` are required by the internal Latte engine. They must match with the fields of your **actual record**. For further reference on creating Latte records, check the [Latte Wiki](/menendezpoo/Latte/Wiki)
 
+# Defining the Explorer Items
+The explorer items are the individual items inside the explorer folder named "Books"
+
+```JavaScript
+// Declare item
+function BookExplorer(r){
+    this.loadsChildren = false;
+    this.loadsChildrenFolders = false;
+    if(r) this.record = r;
+}
+
+// Extend from ExplorerItem
+BookExplorer.prototype = new latte.ExplorerItemDataRecord();
+
+// Name of item
+BookExplorer.prototype.getItemForColumn = function(){
+    return new latte.LabelItem(this.record.name);
+};
+
+// Columns
+BookExplorer.prototype.getColumns = function(){ return ['name'] };
+
+// Icon
+BookExplorer.prototype.getIcon = function(){ return latte.LinearIcon.list };
+```
+The structure of the `BookExplorer` item matches a very specific architecture of the `ExplorerItem` class in the Latte framework. Although not documented here, you can infer how to extend simple things. For further reading take a look to [Latte > Wiki > ExplorerItem Overridables](/menendezpoo/Latte/wiki/ExplorerItem-Overridables)
+
 # Defining the Explorer Folder
 The explorer folder will show directly on the backend explorer.
 
@@ -236,8 +265,11 @@ BooksExplorer.prototype.getColumnHeaders = function(){
 ```
 The structure of the `BooksExplorer` item matches a very specific architecture of the `ExplorerItem` class in the Latte framework. Although not documented here, you can infer how to extend simple things. For further reading take a look to [Latte > Wiki > ExplorerItem Overridables](/menendezpoo/Latte/wiki/ExplorerItem-Overridables)
 
-# Defining the Explorer Items
-The explorer items are the individual items inside the explorer folder named "Books"
+Note that in this step we are declaring `BooksExplorer` in plural. This is *best practice* in latte for declaring folders of entities.
 
 # Handling Explorer Initialization
 We hook to the Explorer initialization to add our "Books" item to the explorer system.
+
+# All together
+
+# Give it a try

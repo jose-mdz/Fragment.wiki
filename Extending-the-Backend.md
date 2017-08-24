@@ -11,9 +11,9 @@ We will break this down to the following steps:
 - [Creating the database table](#creating-the-database-table)
 - [Defining the DataRecord](#defining-the-datarecord)
 - [Client side DataRecord](#client-side-datarecord)
-- Defining the "Folder"
-- Defining the "Items"
-- Handling Explorer Initialization
+- [Defining the Explorer Folder](#defining-the-explorer-folder)
+- [Defining the Explorer Items](#defining-the-explorer-items)
+- [Handling Explorer Initialization](#handling-explorer-initialization)
 
 # Defining the plugin files
 This plugin will use two files: 
@@ -194,3 +194,50 @@ latte._Book = _Book;
 
 ```
 ⚠️ **Important**. Take note that the elements marked `MANDATORY` are required by the internal Latte engine. They must match with the fields of your **actual record**. For further reference on creating Latte records, check the [Latte Wiki](/menendezpoo/Latte/Wiki)
+
+# Defining the Explorer Folder
+The explorer folder will show directly on the backend explorer.
+
+```JavaScript
+// Declare item
+function BooksExplorer(){
+    this.loadsChildrenFolders = false;
+}
+
+// Extend from ExplorerItem
+BooksExplorer.prototype = new latte.ExplorerItem();
+
+// Name
+BooksExplorer.prototype.getName = function(){ return "Books" };
+
+// Icon
+BooksExplorer.prototype.getIcon = function(){ return latte.LinearIcon.list };
+
+// Children Loader
+BooksExplorer.prototype.getChildrenLoader = function(){
+    var _this = this;
+
+    // Make call to server's _Book::catalog method
+    return (
+      new latte.RemoteCall('fragment', '_Book', 'catalog', {})
+    ).withHandlers(function(response){
+
+        // Append items to folder
+        response.forEach(function(r){
+            _this.children.add(new BookExplorer(r))
+        });
+    });
+};
+
+// Column headers
+BooksExplorer.prototype.getColumnHeaders = function(){
+    return [new latte.ColumnHeader("Name", 100)];
+};
+```
+The structure of the `BooksExplorer` item matches a very specific architecture of the `ExplorerItem` class in the Latte framework. Although not documented here, you can infer how to extend simple things. For further reading take a look to [Latte > Wiki > ExplorerItem Overridables](/menendezpoo/Latte/wiki/ExplorerItem-Overridables)
+
+# Defining the Explorer Items
+The explorer items are the individual items inside the explorer folder named "Books"
+
+# Handling Explorer Initialization
+We hook to the Explorer initialization to add our "Books" item to the explorer system.

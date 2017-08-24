@@ -10,9 +10,10 @@ We will break this down to the following steps:
 - [Adding JavaScript to Backend](#adding-javascript-to-the-backend)
 - [Creating the database table](#creating-the-database-table)
 - [Defining the DataRecord](#defining-the-datarecord)
-- Client side DataRecord
-- Defining the ExplorerItem
-- Defining the ExplorerItemDataRecord
+- [Client side DataRecord](#client-side-datarecord)
+- Defining the "Folder"
+- Defining the "Items"
+- Handling Explorer Initialization
 
 # Defining the plugin files
 This plugin will use two files: 
@@ -43,9 +44,11 @@ The backend output can be altered by using the `backend_render` hook:
 
   function do_extend(){
     ?>
-    window.addEventListener('load', function(){
-      alert("Page loaded")!
-    });
+    <script>
+      window.addEventListener('load', function(){
+        alert("Page loaded!")
+      });
+    </script>
     <?php
   }
 
@@ -141,4 +144,53 @@ The DataRecord is the class that will support the server side data functionality
 ```
 ⚠️ **Important**. Take note that the elements marked `MANDATORY` are required by the internal Latte engine. They must match with the fields of your **actual database table**.
 
+# Client Side DataRecord
+Now its time to declare the record at JavaScript level. 
 
+```JavaScript
+/*
+ * NOTE: This code must be inside the "window loaded" function
+ */
+
+// MANDATORY. Declare _Book class
+function _Book(){
+    this._recordType = '_Book';
+    this._moduleName = 'fragment';
+}
+
+// MANDATORY. Inherit from data record
+_Book.prototype = new latte.DataRecord();
+
+// MANDATORY. Fields overrider
+_Book.prototype.onGetFields = function(){
+    return {
+        idbook: this.idbook,
+           name: this.name
+        }
+     };
+
+// MANDATORY. Id overrider
+_Book.prototype.onGetRecordIdName = function(){
+    return 'idbook';
+};
+
+// MANDATORY. Override metadata
+_Book.prototype.getMetadata = function(){
+    return {
+        fields:{
+            idbook: {
+                text: 'Id Of Book',
+                readOnly: true
+            },
+            name: {
+                text: 'Name'
+            }
+        }
+    }
+};
+
+// MANDATORY: Append class to latte namespace
+latte._Book = _Book;
+
+```
+⚠️ **Important**. Take note that the elements marked `MANDATORY` are required by the internal Latte engine. They must match with the fields of your **actual record**. For further reference on creating Latte records, check the [Latte Wiki](/menendezpoo/Latte/Wiki)

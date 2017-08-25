@@ -31,6 +31,11 @@ This plugin will use two files:
         +--📄 _Book.php
 ```
 
+The plugin contains two files:
+
+- `my-plugin.php` This is the main entry of the plugin. The file name must match the plugin name.
+- `_Book.php` This file contains the `_Book` class that will be defined as our `DataRecord`.
+
 # Adding JavaScript to the Backend
 The backend output can be altered by using the `backend_render` hook:
 ```php
@@ -41,9 +46,12 @@ The backend output can be altered by using the `backend_render` hook:
    *
    * Render a JavaScript Block on the Backend
    */
+  require_once "_Book.php";
 
+  // Hook event
   event_register('backend_render', 'do_extend');
 
+  // Function executed when hook is activated
   function do_extend(){
     ?>
     <script>
@@ -297,6 +305,8 @@ All the JavaScript code should be placed inside the window load event, by replac
    *
    * Render a JavaScript Block on the Backend
    */
+
+  require_once "_Book.php";
 
   event_register('backend_render', 'do_extend');
 

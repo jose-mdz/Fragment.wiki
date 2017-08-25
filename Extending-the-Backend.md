@@ -9,8 +9,8 @@ We will break this down to the following steps:
 - [Defining the plugin files](#defining-the-plugin-files)
 - [Adding JavaScript to Backend](#adding-javascript-to-the-backend)
 - [Creating the database table](#creating-the-database-table)
-- [Defining the DataRecord](#defining-the-datarecord)
-- [Client side DataRecord](#client-side-datarecord)
+- [Defining the Server Side DataRecord](#defining-the-server-side-datarecord)
+- [Client the Client Side DataRecord](#defining-the-client-side-datarecord)
 - [Defining the Explorer Items](#defining-the-explorer-items)
 - [Defining the Explorer Folder](#defining-the-explorer-folder)
 - [Handling Explorer Initialization](#handling-explorer-initialization)
@@ -82,7 +82,7 @@ Because of Latte ways of doing things, it is important to define the `idbook` fi
 **Insert some books!**
 Now manually insert some books in order to have some data to work with. A few books will do.
 
-# Defining the DataRecord
+# Defining the Server Side DataRecord
 
 The DataRecord is the class that will support the server side data functionality of the entity.
 
@@ -158,7 +158,7 @@ The DataRecord is the class that will support the server side data functionality
 ```
 ⚠️ **Important**. Take note that the elements marked `MANDATORY` are required by the internal Latte engine. They must match with the fields of your **actual database table**.
 
-# Client Side DataRecord
+# Defining the Client Side DataRecord
 Now its time to declare the record at JavaScript level. 
 
 ```JavaScript

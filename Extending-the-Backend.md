@@ -28,6 +28,7 @@ This plugin will use two files:
      +--📁 my-plugin
         |
         +--📄 my-plugin.php
+        |   
         +--📄 _Book.php
 ```
 

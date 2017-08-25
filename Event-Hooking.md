@@ -72,37 +72,24 @@ register_event('get_global_configuration_settings', function(){
 ```
 
 # Client Events
-Client events are powered by the definition of the following methods:
+Client events are powered by the `UaEvents` class.
 
-- `latte.fragment_event_register` Registers an event.
-- `latte.fragment_event_raise` Raises an event.
+Event Name                   | Argument    | Occurs
+-----------------------------|-------------|------------------------------------
+initializingExplorer         | CmsExplorer | Before inserting the root nodes of the explorer
+initializedExplorer          | CmsExplorer | After inserting the root nodes of the explorer
 
-## Backend Explorer Root Nodes
-This events occur when populating the backend's explorer. Use this events to add custom nodes to the tree.
+## Example
+Handle the `initializedExplorer` event
 
-Event Name                              | Occurs
-----------------------------------------|------------------------------------
-backend-explorer-roots-before           | Before roots populate operation
-backend-explorer-roots-pages-before     | Before population of "Pages" node
-backend-explorer-roots-pages-after      | After population of "Pages" node
-backend-explorer-roots-mgmt-before      | Before *management* Nodes
-backend-explorer-roots-mgmt-after       | After *management* Nodes
-backend-explorer-roots-after            | After population operation
+```JavaScript
+// Handle Explorer initialization
+latte.UaEvents.initializedExplorer.add(function(e){
 
-**Event Object**
+    // Add an item to the explorer
+    e.addRootItem(new MyItemExplorer());
 
-The event object obeys the following interface:
-```typescript
-{
-  items: ExplorerItem[] = [];
-}
-```
-Use the `items` property to add nodes to the tree.
-
-**Example**. Add a custom node to the explorer after the "Pages" node:
-```typescript
-fragment_event_register('backend-explorer-roots-pages-before', (e) => {
-    // Add custom node
-    e.items.push(new MyOwnExplorerItem());
 });
 ```
+
+**Note:** Take a look to the [Extending the Backend](/menendezpoo/Fragment/wiki/Extending-the-Backend) tutorial to learn how to create your own Explorer Items.

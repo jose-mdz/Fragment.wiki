@@ -14,8 +14,8 @@ We will break this down to the following steps:
 - [Defining the Explorer Items](#defining-the-explorer-items)
 - [Defining the Explorer Folder](#defining-the-explorer-folder)
 - [Handling Explorer Initialization](#handling-explorer-initialization)
-- [All together](#all-togegher)
-- [Give it a try](#give-it-a-try)
+- [All Together](#all-together)
+- [Give It a Try](#give-it-a-try)
 
 # Defining the plugin files
 This plugin will use two files: 
@@ -69,6 +69,9 @@ idbook      |int         |auto_increment
 name        |varchar(50) | -
 
 Because of Latte ways of doing things, it is important to define the `idbook` field as *auto_increment*.
+
+**Insert some books!**
+Now manually insert some books in order to have some data to work with. A few books will do.
 
 # Defining the DataRecord
 
@@ -270,6 +273,57 @@ Note that in this step we are declaring `BooksExplorer` in plural. This is *best
 # Handling Explorer Initialization
 We hook to the Explorer initialization to add our "Books" item to the explorer system.
 
-# All together
+```JavaScript
+// Handle Explorer initialization
+latte.UaEvents.initializedExplorer.add(function(e){
 
-# Give it a try
+    // Add the Books item as a root item
+    e.addRootItem(new BooksExplorer());
+
+});
+```
+
+The code above just handles the explorer initialization using the UaEvents class in Fragment, and adds a *root item* using our `BooksExplorer` class.
+
+
+# All Together
+All the JavaScript code should be placed inside the window load event, by replacing the code specified by the comments.:
+
+```php
+<?php
+
+  /**
+   * File: /fragment/plugins/my-plugin/my-plugin.php
+   *
+   * Render a JavaScript Block on the Backend
+   */
+
+  event_register('backend_render', 'do_extend');
+
+  function do_extend(){
+    ?>
+    <script>
+      window.addEventListener('load', function(){
+
+         // Code: Client Side DataRecord
+
+         // Code: Defining the Explorer Items
+
+         // Code: Defining the Explorer Folder
+
+         // Code: Handling Explorer Initialization
+
+      });
+    </script>
+    <?php
+  }
+
+```
+
+# Give It a Try
+Save the files and reload your backend. 
+
+- You should be able to see the "Books" Item in the explorer after all other items.
+- Click the "Books" item.
+- The books you inserted in the database should be loaded in the items side of the explorer.
+

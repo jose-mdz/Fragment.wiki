@@ -316,13 +316,13 @@ All the JavaScript code should be placed inside the window load event, by replac
     <script>
       window.addEventListener('load', function(){
 
-         // Code: Client Side DataRecord
+         // Place Code: Client Side DataRecord
 
-         // Code: Defining the Explorer Items
+         // Place Code: Defining the Explorer Items
 
-         // Code: Defining the Explorer Folder
+         // Place Code: Defining the Explorer Folder
 
-         // Code: Handling Explorer Initialization
+         // Place Code: Handling Explorer Initialization
 
       });
     </script>

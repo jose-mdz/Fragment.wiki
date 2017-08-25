@@ -337,4 +337,6 @@ Save the files and reload your backend.
 - You should be able to see the "Books" Item in the explorer after all other items.
 - Click the "Books" item.
 - The books you inserted in the database should be loaded in the items side of the explorer.
+- Select a Book.
+- You should be able to change the book name by entering the name in the text box and clicking the *Save* button.
 

@@ -1,4 +1,5 @@
 **Getting Started**
+- [Run with Docker](/menendezpoo/Fragment/wiki/Running-with-Docker)
 - [3 Minute Install](/menendezpoo/Fragment/wiki/3-Minute-Install)
 - [Prequisites](https://github.com/menendezpoo/Fragment/wiki/Prequisites)
 - [Installing Fragment](https://github.com/menendezpoo/Fragment/wiki/Installing-Fragment)

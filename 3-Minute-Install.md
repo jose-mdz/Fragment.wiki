@@ -1,3 +1,5 @@
+**⚠️ NOTE**: This install refers to MySQL mode 
+
 Make sure you meet the requirements on our [Prequisites](https://github.com/menendezpoo/Fragment/wiki/Prequisites) page.
 
 # Step 1: Download Fragment
